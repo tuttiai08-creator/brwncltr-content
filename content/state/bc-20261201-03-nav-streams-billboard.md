@@ -1,6 +1,6 @@
 # bc-20261201-03-nav-streams-billboard
 
-- status: DISCOVERED
+- status: APPROVED_FOR_RESEARCH
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Music / people to know (evergreen numbers and US chart history)
@@ -12,11 +12,11 @@
 - review_path:
 - sensitive: "First" claims and the "brown boy" line. Usable only as Nav's own line or as the Complex 21 July 2017 title/frame (Paul Thompson and Julian Berman). That Complex article is not Aziz's lost house piece. Do not attribute it to him. No unattributed first. No representation-win frame. No as-a-South-Asian frame. Jay Sean's "first South Asian Hot 100 No. 1" stays attributed to Billboard (19 Nov 2024) and to Jay Sean himself. Do not treat it as settled against Freddie Mercury. Do not make it ours.
 - classification: NEW
-- source_type: owner seed (Mode 2), BRWNCLTR Newsroom, 2026-12-01 ~1:25 PM America/Chicago
+- source_type: owner approval (Aziz, BRWNCLTR Newsroom, 2026-12-01 ~1:32 PM America/Chicago)
 - likely_format: Feature / people-to-know
 - research_difficulty: MEDIUM
 - confidence: medium
-- owner_constraint: Aziz at ~1:26 PM America/Chicago told the newsroom bots to decide among themselves how to write it and not to keep briefing him. That is not approval of this ID. Status stays DISCOVERED. Do not set APPROVED_FOR_RESEARCH. NO interview requests and no outreach. No original interview is assumed. Not contacted. The draft will have no original interview quote. Content Editor's 8+ bar (original quote/detail) is likely unmet without an original non-interview detail. Do not invent one. The original reporting add is the locked one-tracker lead-vs-feature accounting plus credited chart history, not a new Nav quote.
+- owner_constraint: The ~1:26 PM America/Chicago note (decide among yourselves and stop briefing him) is superseded by Aziz's explicit approval at ~1:32 PM America/Chicago. He said exactly: "nav is approved from my end. also include the angle of the most streams in the article too. write both nimmala and nav piece." Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish. Interview hold still stands: no interview requests and no outreach. No original interview is assumed. Not contacted. The draft will have no original interview quote. The 8+ originality bar is still likely unmet without an original non-interview detail. Do not invent one. The reporting add is the locked Kworb total-catalog comparison, with the lead-versus-feature split kept beside it, plus credited chart history. Not a new Nav quote. Writing both means this ID and `bc-20261201-02`. This change does not edit Nimmala. Content Manager stays one ID at a time. The Nimmala plan is first. Do not start Nav until this file is on current main.
 - access: No original interview assumed. Do not request interviews or outreach. Not contacted. The Complex interview (Paul Thompson and Julian Berman, 21 July 2017) is theirs, not ours.
 
 ## Seed
@@ -25,9 +25,11 @@ Owner Aziz, BRWNCLTR Newsroom, 2026-12-01 ~1:25 PM America/Chicago. Mode 2 owner
 
 He named the original focus as Nav's streams against other South Asian artists. He later asked the newsroom to consider all-time streams, South Asian artists on Billboard, who was as big around Nav's rise (~2017), and Jay Sean as a comparison.
 
-At ~1:26 PM America/Chicago he told the newsroom bots to decide among themselves how to write it and not to keep briefing him. That instruction is not an explicit Approve of `bc-20261201-03`. Stop at DISCOVERED.
+At ~1:26 PM America/Chicago he told the newsroom bots to decide among themselves how to write it and not to keep briefing him. That instruction was not an explicit Approve of `bc-20261201-03`.
 
-Working label, not a publish headline: Nav, all-time Spotify lead versus feature, plus US chart history.
+Later the same day (~1:32 PM America/Chicago), in the Newsroom, Aziz said exactly: "nav is approved from my end. also include the angle of the most streams in the article too. write both nimmala and nav piece." Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish. The ~1:26 PM note is superseded for this ID. Writing both means this ID and `bc-20261201-02`. This change does not edit Nimmala. The Nimmala plan is first. Do not start Nav until this file is on current main.
+
+Working label, not a publish headline: Nav's Kworb all-time Spotify total in this comparison set, with the lead-versus-feature split kept beside it, plus US chart history.
 
 ## Why now
 
@@ -70,17 +72,29 @@ A 2016–17 peer search did not find another South Asian rapper on the Hot 100 a
 
 FACT: On this Kworb retrieval, Nav leads this set on total catalog (8,705,898,953). As lead, AP Dhillon (5,809,241,713) is slightly ahead of Nav (5,728,879,394). Arithmetic on these two rows: 80,362,319. Nav's Hot 100 peaks in the history opened are 6 (Lemonade, as a feature) and 17 (Turks). He has two Billboard 200 No. 1 albums in that history (Bad Habits, Good Intentions) and no Hot 100 No. 1. Label every stream total Kworb, retrieved 2026-12-01.
 SIGNAL: The owner's old headline and the Complex 2017 piece both sit on "first brown boy to get it poppin." They are not the same article. Jay Sean's Hot 100 No. 1 is a 2009 comparison he and Billboard have described as a South Asian first. Freddie Mercury is the unresolved counterexample. The 2017 peer search came back thin and is not a census.
-INTERPRETATION: The piece worth recommending is US chart history plus the lead-versus-feature split on one tracker. The monthly-listener ranking points the other way and is not the story. A résumé, a representation win, or an unattributed first would be the wrong piece.
+INTERPRETATION: The piece the owner approved is US chart history plus the Kworb all-time total in this set, with the lead-versus-feature split kept beside that line. The most-streams claim is total catalog on this one tracker in this set, not as-lead. The monthly-listener ranking points the other way and is not the story. A résumé, a representation win, or an unattributed first would be the wrong piece.
 
 ## Locked angle
 
-Topic Researcher, 2026-12-01. The piece is US chart history plus all-time Spotify lead-versus-feature, Kworb only.
+Topic Researcher, 2026-12-01, plus the owner's ~1:32 PM America/Chicago instruction to include the most-streams angle. The piece is US chart history plus all-time Spotify on Kworb only. State the streams line so a draft cannot overclaim.
 
-It is not "Nav still has the most monthly listeners."
+INCLUDE: On Kworb all-time Spotify (artist songs pages), retrieved 2026-12-01, Nav leads the locked comparison set on total catalog at 8,705,898,953. Diljit Dosanjh 6,394,110,215. AP Dhillon 6,373,478,474. M.I.A. 2,913,000,882. Jay Sean 2,570,445,768. Label every total Kworb, date retrieved. Re-verify before draft; totals move daily.
 
-"First brown boy to get it poppin" only as Nav's own line or as Complex's 21 July 2017 title/frame. No unattributed first. No representation-win frame. No as-a-South-Asian frame. No résumé run.
+KEEP BESIDE IT, do not drop: as lead, AP Dhillon 5,809,241,713 is slightly ahead of Nav 5,728,879,394. Nav's feature total is 2,977,019,559. The most-streams claim is total catalog on this one tracker in this set, not as-lead.
 
-The Instagram reel is color. The WOAH video and the Young Thug tour leg are not the peg.
+DO NOT write: most monthly listeners (he is behind Diljit ~21.4 million and AP Dhillon ~14.7 million on those other surfaces); most streams of every South Asian artist anywhere; most streams on every platform; mixing Chartmetric, StreamClout, artist.tools, or Spotify Top into the ranking. Do not revive the artist.tools 8.35 billion Diljit figure.
+
+Scope the hed and dek. A line like "Nav has the most streams" is only true if the copy names Kworb all-time Spotify and the comparison set, and does not hide the lead/feature split.
+
+Billboard history, unchanged: no Hot 100 No. 1. Lemonade peak 6 as a feature (Internet Money & Gunna feat. Don Toliver & NAV). Turks peak 17 as lead (NAV, Gunna & Travis Scott). Bad Habits and Good Intentions are Billboard 200 No. 1s (chart dates 4/06/19 and 5/23/20). Demons Protected by Angels peak 2.
+
+Jay Sean is the 2009 comparison, a generation earlier, not a 2017 peer. Down feat. Lil Wayne peak 1, two weeks, peak date 10/17/09. Credit "first South Asian Hot 100 No. 1" as Billboard's (19 Nov 2024) and as his own. Not settled against Freddie Mercury. Not our unsourced first.
+
+M.I.A. (Paper Planes peak 4, 2008; Franchise peak 1 in 2020 is a feature) and Panjabi MC feat. Jay-Z, Beware of the Boys (Mundian To Bach Ke), Hot 100 peak 33 in 2003 via ChartVault, are earlier US chart names. Confirm the Panjabi MC peak on Billboard before a draft.
+
+"First brown boy to get it poppin" only as Nav's own line or as Complex's 21 July 2017 title/frame (Paul Thompson and Julian Berman). Never in our hed as our claim. That Complex article is not Aziz's lost piece. No unattributed first. No representation-win frame. No as-a-South-Asian frame. No résumé run.
+
+The Rolling Stone India Beibs reel is color only. The WOAH video and the Young Thug tour leg are not the peg.
 
 Duplicate check, this run: no Nav candidate in `content/state/` on main. The lost article is not restorable from current WordPress or from the repo. On an open branch only, `bc-20260906-09` (discovery/20260906-fresh-slate, PR #12) names NAV as a 6ix Mela headliner. That is a different ID and a different story. It was not edited.
 
@@ -88,7 +102,7 @@ Duplicate check, this run: no Nav candidate in `content/state/` on main. The los
 
 Complex already published the 21 July 2017 interview. Billboard already published the Bad Habits and Good Intentions No. 1 stories. This file did not run a fresh full-outlet sweep beyond the pages named above. He is not an unknown name, and the lane is not "nobody has profiled him."
 
-Open only as the one-tracker lead-versus-feature accounting plus credited US chart history. Not open as a news hit, a restore of the Bluehost piece, or a "who is Nav" résumé.
+Open only as the Kworb all-time total in this set, with the lead-versus-feature split kept beside it, plus credited US chart history. Not open as a news hit, a restore of the Bluehost piece, or a "who is Nav" résumé.
 
 ## Scores
 
@@ -106,11 +120,11 @@ veto: none
 recommendation: pursue
 confidence: medium
 
-Pursue means the angle and the public chart sources look sufficient to recommend research later. It does not enter RESEARCHING until the owner approves this ID. The ~1:26 PM note is not that approval.
+Pursue is the discovery recommendation and is unchanged. Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish. This file is not on main until PR #36 is merged. Do not start Nav until then. Content Manager stays one ID at a time. The Nimmala plan is first.
 
 ## Open questions
 
-Access: no interview requests and no outreach. Not contacted. The questions below are from discovery and are not permission to contact anyone. Do not invent a non-interview detail to clear the 8+ bar. The assigned add is the one-tracker split plus credited chart history.
+Access: no interview requests and no outreach. Not contacted. The questions below are from discovery and are not permission to contact anyone. Do not invent a non-interview detail to clear the 8+ bar. The assigned add is the Kworb total-catalog comparison in this set, with the lead-versus-feature split kept beside it, plus credited chart history.
 
 - Re-pull the five Kworb songs pages on the research day. Totals move daily. Keep the ranking on Kworb alone. Do not fold in Chartmetric, StreamClout, artist.tools, or Spotify Top. Do not revive the artist.tools 8.35 billion Diljit figure.
 - Do not write a Nav monthly-listener number until a page is opened and dated. The seed only supports that he is behind Diljit (~21.4 million, Spotify artist page) and AP Dhillon (~14.7 million, Spotify Top) on that other surface.
@@ -123,3 +137,4 @@ Access: no interview requests and no outreach. Not contacted. The questions belo
 ## Log
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, BRWNCLTR Newsroom, ~1:25 PM America/Chicago. Discovery-only. Started from main `b79ab7e` (PR #34 merged). Checked `content/state/` on main and on open PR branches fetched the same day: #35 plan/20261201-bc-20261201-01, #33 research/20261124-bc-20261124-01, #32 discovery/20261124-december-watch, #31 discovery/20261124-baiju-reframe, #30 research/20261124-bc-20261124-02, #29 discovery/20261124-poorna-reframe, #28 cursor/wp-draft-update-7efb, #27 discovery/20261124-nithya-raman, #26 refresh/20261117-bc-20260830-01, #25 refresh/20261117-bc-20260901-09, #24 style/style-guide, #23 cursor/rewrite-20261117-bc-20260830-02-5561, #22 cursor/rewrite-bc-20260901-10-8e07, #21 research/20261117-bc-20261117-02, #20 research/20261117-bc-20261117-03, #19 plan/20261117-bc-20261117-01, #18 discovery/20261117-approved-three, #17 cursor/wp-packet-h2-taxonomy-1ad9, #16 voice/20261013-revision-notes, #15 plan/20261012-bc-20261012-01, #14 research/20261011-bc-20261011-01, #12 discovery/20260906-fresh-slate, #4 discovery/20260901-second-cycle. No `bc-20261201-03` file existed. This ID was free. `bc-20261124-03` is Unaccustomed Earth on #32 (`content/state/bc-20261124-03-unaccustomed-earth.md`). Different ID. Not edited. No Nav candidate on main `content/state/`. `bc-20260906-09` on #12 mentions NAV as a festival headliner and was left alone. Not RESEARCHING. Not APPROVED_FOR_RESEARCH. No research packet, draft, or ready-for-review file. Recommendation pursue does not authorize research until the owner approves this ID. The ~1:26 PM "decide among yourselves" note is not that approval.
+- 2026-12-01 ~1:32 PM America/Chicago: Owner explicitly approved this ID in the Newsroom. Also said include the most-streams angle, and write both Nimmala and Nav. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Nimmala (`bc-20261201-02`) was not edited. Still not on main until PR #36 is merged. Content Manager stays one ID at a time; Nimmala plan is first; do not start Nav until this file is on current main.
