@@ -1,6 +1,6 @@
 # bc-20261201-02-arjun-nimmala
 
-- status: DISCOVERED
+- status: APPROVED_FOR_RESEARCH
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Sports beyond cricket / people to know
@@ -12,15 +12,18 @@
 - review_path:
 - sensitive: Heritage "first" claims. Chuck Murr's line that Nimmala wants to be the first everyday player of Indian descent is his reported aim, in Murr's narration, not a quotation and not brwncltr's frame. Murr separately writes that Kumar Rocker became the first pitcher with Indian heritage in 2024, and that nobody born in India has played in an MLB game. Those sentences were not audited against an MLB list. Do not repeat them as unsourced fact. Yahoo's additional "first first-generation Indian American taken in the first round" sentence is not in the Forbes text opened this run.
 - classification: NEW
-- source_type: owner seed (Mode 2)
+- source_type: owner approval (Aziz, 1:1 with Topic Researcher, 2026-12-01 ~11:50 AM America/Chicago)
 - likely_format: Profile / people-to-know
 - research_difficulty: MEDIUM
 - confidence: medium
-- access: Los Angeles Angels media relations, for a phone interview. Not contacted. He has already spoken to Chuck Murr (quotes in the 27 Nov Forbes piece). That is Forbes's interview, not ours.
+- owner_constraint: NO interview requests, no outreach to Netflix, Momina Duraid, Angels media relations, the talent, or anyone else, until AFTER the piece is published. Access remains a later, post-publish option only. Not contacted. The draft will have no original interview quote under this constraint, so Content Editor's 8+ bar (original quote/detail) is likely unmet unless another original, non-interview detail is found. Do not invent that detail.
+- access: Post-publish option only: Los Angeles Angels media relations, for a phone interview. Not contacted. No outreach until after the piece is published. He has already spoken to Chuck Murr (quotes in the 27 Nov Forbes piece). That is Forbes's interview, not ours.
 
 ## Seed
 
-Owner Aziz, 2026-12-01 (America/Chicago), asked for a discovery-only persist of two candidates from the weekly competitor gap scan. Mode 2 owner-seed. This file is only Angels prospect Arjun Nimmala. Stop at DISCOVERED.
+Owner Aziz, 2026-12-01 (America/Chicago), asked for a discovery-only persist of two candidates from the weekly competitor gap scan. Mode 2 owner-seed. This file is only Angels prospect Arjun Nimmala. Discovery logged at DISCOVERED.
+
+Later the same day (~11:50 AM America/Chicago), in a 1:1 with Topic Researcher, Aziz said to move both IDs along and to pass on interviews until after the piece is published. Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish.
 
 The scan said Yahoo summarized a Forbes report that his stated goal is to become MLB's first everyday player of Indian descent. That line stays his reported aim, credited, and is never this publication's unsourced "first."
 
@@ -77,7 +80,9 @@ confidence: medium
 
 ## Open questions
 
-- Get the everyday-player aim in his own words (Angels interview, or a clip) before anyone puts it in quotation marks. Murr does not.
+Access: No interview requests and no outreach to Netflix, Momina Duraid, Angels media relations, the talent, or anyone else, until after the piece is published. Angels media relations stays a post-publish option only. Not contacted. The draft will have no original interview quote under this hold. Content Editor's 8+ bar (original quote/detail) is likely unmet unless another original, non-interview detail is found in published sources. Do not invent that detail. The questions below are from discovery and are not permission to contact anyone.
+
+- Get the everyday-player aim in his own words (Angels interview, or a clip) before anyone puts it in quotation marks. Murr does not. That interview is not available under the owner hold; do not request it until after the piece is published.
 - Open the Orange County Register item behind the NBC note before quoting Mozeliak beyond what NBC already says.
 - Open the current MLB Pipeline card before printing "No. 1" or "No. 34" as the live list. Murr and Yahoo are 27–30 Nov.
 - Do not resolve Rocker, "nobody born in India," or "first first-generation first-rounder" without a primary. They are out of frame unless a later assignment says otherwise.
@@ -87,3 +92,4 @@ confidence: medium
 ## Log
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, America/Chicago. Discovery-only. Checked `content/state/` on main and on open discovery/plan branches including December WATCH (#32), Baiju (#31), Nithya Raman (#27), Poorna reframe (#29), and approved-three (#18). No `bc-20261201-*` file existed. This ID was free. Not RESEARCHING. No research packet, draft, or ready-for-review file. Recommendation pursue does not authorize research until the owner approves this ID.
+- 2026-12-01: Owner Aziz approved both IDs to move along ("lets move both along") and said pass on interviews until after the piece is published. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Discovery PR still unmerged; Content Manager must not start until this PR is on main, and then one ID at a time, plan gate first.

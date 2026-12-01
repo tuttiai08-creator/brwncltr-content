@@ -1,6 +1,6 @@
 # bc-20261201-01-jo-bachay-hain-sang-samait-lo
 
-- status: DISCOVERED
+- status: APPROVED_FOR_RESEARCH
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Film/TV/streaming (secondary: diaspora life, only as the audience for a Pakistani Urdu series)
@@ -12,15 +12,18 @@
 - review_path:
 - sensitive: India–Pakistan tit-for-tat over this series (politics; cross-border cultural restrictions). BBC situates the Pakistan Telecommunication Authority request against 2025 tensions. Do not retell that violence, do not make the regulator fight the frame, and do not generalize about either industry. "First Pakistani original" only as one attributed clause if a later piece uses it at all. Netflix's own title page also carries an "Emirati" genre tag that must not be repeated as the show's origin.
 - classification: NEW
-- source_type: owner seed (Mode 2)
+- source_type: owner approval (Aziz, 1:1 with Topic Researcher, 2026-12-01 ~11:50 AM America/Chicago)
 - likely_format: Culture feature
 - research_difficulty: MEDIUM
 - confidence: medium
-- access: Netflix publicity (MENA) and Momina Duraid / Momina Duraid Productions, for the on-screen credit (director and creator versus "showrunner") and for the Emirati catalog tag. Not contacted. Arab News and Dawn already published launch remarks.
+- owner_constraint: NO interview requests, no outreach to Netflix, Momina Duraid, Angels media relations, the talent, or anyone else, until AFTER the piece is published. Access remains a later, post-publish option only. Not contacted. The draft will have no original interview quote under this constraint, so Content Editor's 8+ bar (original quote/detail) is likely unmet unless another original, non-interview detail is found. Do not invent that detail.
+- access: Post-publish option only: Netflix publicity (MENA) and Momina Duraid / Momina Duraid Productions, for the on-screen credit (director and creator versus "showrunner") and for the Emirati catalog tag. Not contacted. No outreach until after the piece is published. Arab News and Dawn already published launch remarks.
 
 ## Seed
 
-Owner Aziz, 2026-12-01 (America/Chicago), asked for a discovery-only persist of two candidates from the weekly competitor gap scan. Mode 2 owner-seed. This file is only *Jo Bachay Hain Sang Samait Lo* (English title on Netflix: *All The Love Our Hearts Carry*). Stop at DISCOVERED.
+Owner Aziz, 2026-12-01 (America/Chicago), asked for a discovery-only persist of two candidates from the weekly competitor gap scan. Mode 2 owner-seed. This file is only *Jo Bachay Hain Sang Samait Lo* (English title on Netflix: *All The Love Our Hearts Carry*). Discovery logged at DISCOVERED.
+
+Later the same day (~11:50 AM America/Chicago), in a 1:1 with Topic Researcher, Aziz said to move both IDs along and to pass on interviews until after the piece is published. Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish.
 
 The scan's proposed angle, kept: a culture piece for diaspora viewers who grew up on *Humsafar*, with Fawad Khan and Mahira Khan together again. India–Pakistan regulator and streaming politics stay in the background.
 
@@ -74,6 +77,8 @@ confidence: medium
 
 ## Open questions
 
+Access: No interview requests and no outreach to Netflix, Momina Duraid, Angels media relations, the talent, or anyone else, until after the piece is published. Netflix publicity and Momina Duraid stay a post-publish option only. Not contacted. The draft will have no original interview quote under this hold. Content Editor's 8+ bar (original quote/detail) is likely unmet unless another original, non-interview detail is found in published sources. Do not invent that detail. The questions below are from discovery and are not permission to contact anyone.
+
 - Is playback actually live in any catalog before 4 Dec, or is the Netflix title page a pre-release shell? The fetch showed a "Watch" page and no date.
 - Will Netflix publicity confirm Momina Duraid's credit as director, creator, producer, or showrunner, in those words?
 - Why does the Netflix title page tag the series "Emirati"?
@@ -84,3 +89,4 @@ confidence: medium
 ## Log
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, America/Chicago. Discovery-only. Checked `content/state/` on main and on open discovery/plan branches including December WATCH (#32), Baiju (#31), Nithya Raman (#27), Poorna reframe (#29), and approved-three (#18). No `bc-20261201-*` file existed. This ID was free. Not RESEARCHING. No research packet, draft, or ready-for-review file. Recommendation watch: premiere is 4 Dec, window is days, and the live lane is the fight we are not using.
+- 2026-12-01: Owner Aziz approved both IDs to move along ("lets move both along") and said pass on interviews until after the piece is published. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Discovery PR still unmerged; Content Manager must not start until this PR is on main, and then one ID at a time, plan gate first.
