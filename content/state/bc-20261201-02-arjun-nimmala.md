@@ -1,15 +1,15 @@
 # bc-20261201-02-arjun-nimmala
 
-- status: APPROVED_FOR_DRAFT
+- status: READY_FOR_REVIEW
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Sports beyond cricket / people to know
 - story_type_hypothesis: Profile (people-to-know). Not a prospect ranking blurb and not an "MLB history" news hit.
 - recommendation: pursue
 - blocked_reason:
-- research_path:
+- research_path: content/research/bc-20261201-02-20261201.md
 - draft_path:
-- review_path:
+- review_path: content/ready-for-review/20261201-bc-20261201-02-arjun-nimmala.md
 - sensitive: Heritage "first" claims. Chuck Murr's line that Nimmala wants to be the first everyday player of Indian descent is his reported aim, in Murr's narration, not a quotation and not brwncltr's frame. Murr separately writes that Kumar Rocker became the first pitcher with Indian heritage in 2024, and that nobody born in India has played in an MLB game. Those sentences were not audited against an MLB list. Do not repeat them as unsourced fact. Yahoo's additional "first first-generation Indian American taken in the first round" sentence is not in the Forbes text opened this run.
 - classification: NEW
 - source_type: owner approval (Aziz, 1:1 with Topic Researcher, 2026-12-01 ~11:50 AM America/Chicago)
@@ -104,3 +104,4 @@ Story plan is in content/state/bc-20261201-02-arjun-nimmala-plan.md. Owner Aziz 
 - 2026-12-01: Owner Aziz approved both IDs to move along ("lets move both along") and said pass on interviews until after the piece is published. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Discovery PR still unmerged; Content Manager must not start until this PR is on main, and then one ID at a time, plan gate first.
 - 2026-12-01: Discovery PR #34 is merged to main (2026-12-01 11:58 AM America/Chicago), so the earlier log line saying it was unmerged is out of date. Owner Aziz said "switch" in the Newsroom (about 1:26 PM America/Chicago), making this ID the one in progress; bc-20261201-01 stays parked and is untouched. Content Manager wrote the story plan from current main plus a planning-level source pass. Status PLAN_READY_FOR_APPROVAL. Not RESEARCHING, not DRAFTING. No research packet, draft or ready-for-review file. Production queue does not list this ID, so no queue change. Waiting on owner approval of title, angle and outline.
 - 2026-12-01: Owner Aziz said "plan approved, proceed" in the Newsroom (about 1:44 PM America/Chicago) for this plan. Status APPROVED_FOR_DRAFT. Headline, dek, angle and outline as written, including the likely 7 cap. Interviews still held. Pre-write note sent to the Content Editor. No full draft until that go. No packet or ready-for-review file yet. Not merged. Not published. Nav not started.
+- 2026-12-01: Content Manager filed the draft and research packet. Status READY_FOR_REVIEW. Owner had approved the plan and said go. Content Editor pre-write was Adjust, then go; adjusts applied. No original interview or quote. Likely Content Editor cap of 7. Not merged. Not published. Interviews still held.
