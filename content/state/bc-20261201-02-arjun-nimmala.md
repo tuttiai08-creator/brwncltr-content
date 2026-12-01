@@ -1,6 +1,6 @@
 # bc-20261201-02-arjun-nimmala
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Sports beyond cricket / people to know
@@ -89,7 +89,17 @@ Access: No interview requests and no outreach to Netflix, Momina Duraid, Angels 
 - Spring training report date was not checked. Do not invent one.
 - MLB.com's 2023 Mayo feature timed out. It is not a source for this file.
 
+## Plan
+
+Story plan is in content/state/bc-20261201-02-arjun-nimmala-plan.md (PLAN_READY_FOR_APPROVAL, 2026-12-01). Plan only. No research packet, draft or ready-for-review file exists. Interview hold unchanged: no interviews or outreach until after publish.
+
+- Recommended headline: Six Teams, One Trade, Two Injuries: Arjun Nimmala's Year
+- Spine: his own reported lines about being first, set against the 2026 season (trade, two injuries, six teams, Arizona Fall League). Any "first" stays attributed. The everyday-player aim stays Chuck Murr's narration.
+- Recommendation: APPROVE PLAN, on the condition that Aziz accepts a likely Content Editor cap of 7 for a draft with no original quote or detail from our own reporting.
+- Owner action needed: approve, revise or pass the title, angle and outline. No drafting until then.
+
 ## Log
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, America/Chicago. Discovery-only. Checked `content/state/` on main and on open discovery/plan branches including December WATCH (#32), Baiju (#31), Nithya Raman (#27), Poorna reframe (#29), and approved-three (#18). No `bc-20261201-*` file existed. This ID was free. Not RESEARCHING. No research packet, draft, or ready-for-review file. Recommendation pursue does not authorize research until the owner approves this ID.
 - 2026-12-01: Owner Aziz approved both IDs to move along ("lets move both along") and said pass on interviews until after the piece is published. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Discovery PR still unmerged; Content Manager must not start until this PR is on main, and then one ID at a time, plan gate first.
+- 2026-12-01: Discovery PR #34 is merged to main (2026-12-01 11:58 AM America/Chicago), so the earlier log line saying it was unmerged is out of date. Owner Aziz said "switch" in the Newsroom (about 1:26 PM America/Chicago), making this ID the one in progress; bc-20261201-01 stays parked and is untouched. Content Manager wrote the story plan from current main plus a planning-level source pass. Status PLAN_READY_FOR_APPROVAL. Not RESEARCHING, not DRAFTING. No research packet, draft or ready-for-review file. Production queue does not list this ID, so no queue change. Waiting on owner approval of title, angle and outline.
