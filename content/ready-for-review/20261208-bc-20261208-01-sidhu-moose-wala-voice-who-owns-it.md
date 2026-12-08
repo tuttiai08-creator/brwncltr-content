@@ -56,9 +56,9 @@ Cold open (Gurugram) > the point > Where the voice has been (Oct hologram, Nov S
 
 ## Full draft
 
-Fred again.. had been hinting at a Sidhu Moose Wala track since November. At his first show in India, at Leisure Valley in Gurugram on December 5, he announced a special new collaboration, and the moment footage of Sidhu Moose Wala came up on the screens, the crowd erupted. The Hindu's reviewer called it the loudest roar of the night and didn't find it surprising: Moose Wala's "unmistakable baritone is practically a rite of passage for anyone looking to claim Delhiite credentials."
+At his first show in India, at Leisure Valley in Gurugram on December 5, Fred again.. announced a special new collaboration, and the moment Sidhu Moose Wala came up on the screens, the crowd let out what The Hindu's reviewer called the loudest roar of the night. The reviewer wasn't surprised: Moose Wala's "unmistakable baritone is practically a rite of passage for anyone looking to claim Delhiite credentials."
 
-That baritone has outlived the man. Moose Wala, the Punjabi rapper and singer, was shot dead in May 2022 at 28, and his team has kept releasing his songs since. In 2026 his voice turned up in three places. His family put him on arena stages as a hologram in October, a label went to the Delhi High Court in November to release a song he recorded, and in December a British producer played him to a field in Haryana. The crowd hears one voice, but the rights behind it don't sit with one person: a recording can be assigned and inherited, while in India the right to a person's voice and likeness dies with them.
+Moose Wala, the Punjabi rapper and singer, was shot dead in May 2022 at 28, and his team has kept releasing his songs since. In 2026 his voice turned up in three places. His family put him on arena stages as a hologram in October, a label went to the Delhi High Court in November to release a song he recorded, and in December a British producer played him to a field in Haryana. The crowd hears one voice, but the rights behind it don't sit with one person: a recording can be assigned and inherited, while in India the right to a person's voice and likeness dies with them.
 
 ## Where the voice has been
 
@@ -72,11 +72,11 @@ The track Fred played is still unreleased, with no title or release date announc
 
 ## What the law can hold
 
-Copyright can pass to a dead artist's heirs, but Indian courts have generally held that personality rights can't, Delhi advocate Nisha Verma noted in LiveLaw on December 8. If that's right, the strongest claim on a song he recorded may belong to whoever holds the contract he signed while alive. The Delhi High Court held in 2023 that a dead star's personality rights don't pass to heirs, when Sushant Singh Rajput's father tried to stop a film about his son: the actor's rights to privacy, publicity and personality "are not heritable. They died with the death of SSR."
+Copyright can pass to a dead artist's heirs, Delhi advocate Nisha Verma noted in LiveLaw on December 8, while Indian courts have generally held that personality rights don't. The Delhi High Court said as much in 2023, when Sushant Singh Rajput's father tried to stop a film about his son: the actor's rights to privacy, publicity and personality "are not heritable. They died with the death of SSR."
 
-That leaves heirs fighting over recordings. In 2022 the family went to court in Mansa and got the release of "Jaandi Vaar" blocked, and Verma's point is that the earlier case had no proven lifetime assignment in it. Only the rights Moose Wala still held when he died could pass to his parents, and if the 2020 agreement is genuine and valid, she wrote, he may already have transferred them, though an assignment like the one over "Phantom Ferrari" only counts under Section 19 if it is written and signed and spells out the rights, term, territory and royalty.
+In 2022 the family went to court in Mansa and got the release of "Jaandi Vaar" blocked. Verma points out that case had no proven lifetime assignment in it. Only the rights Moose Wala still held when he died could pass to his parents, and if the 2020 agreement is genuine and valid, she wrote, he may already have transferred them. Under Section 19, an assignment like the one over "Phantom Ferrari" only counts if it is written and signed and spells out the rights, term, territory and royalty.
 
-Michael Jackson's story shows the other version. California law makes a dead celebrity's name, voice and likeness a property right that heirs can inherit, and it lasts 70 years after death. When the so-called hologram of Jackson performed "Slave to the Rhythm" at the 2014 Billboard Music Awards, the estate was behind it, through Optimum Productions, the estate-owned company that contracted the projection's producer and kept "the right to approve all future uses" of his likeness. In India, the rights to a dead star's voice and likeness died with the person, so what Moose Wala's family and his label are fighting over is his recordings.
+California law runs the other way: it makes a dead celebrity's name, voice and likeness property heirs can inherit for 70 years. When the so-called hologram of Michael Jackson performed "Slave to the Rhythm" at the 2014 Billboard Music Awards, the estate was behind it, through Optimum Productions, the estate-owned company that contracted the projection's producer and kept "the right to approve all future uses" of his likeness. In India, Moose Wala's family and his label are fighting over his recordings.
 
 Back in Gurugram, the moment lasted a few minutes. The footage came up on the screens at Leisure Valley, the roar went up, and before it had peaked, The Hindu's reviewer noted, Fred was already thanking the crowd.
 
@@ -155,3 +155,12 @@ Read-aloud and unslop scan after revision: dashes 0; "according to" 0; "which" 0
 - **Risky claims:** "knew instantly" rests on The Hindu's eyewitness line that the roar came "the moment" the footage appeared; the Sibal and Jain lines are oral and attributed to Law Chakra; "no outcome has been reported" for 3 and 5 Dec; "The track Fred played is still unreleased" rests on India Today ("teasing an unreleased track").
 - **Packaging:** the SEO title is now "Three Places Sidhu Moose Wala's Voice Turned Up in 2026, and Why the Rights Are Split", built on our three-uses angle instead of mirroring LiveLaw's "Who Owns Dead Singer's Voice?". The meta is updated to match. The H1 stays Aziz's locked headline.
 - **Still open:** a human captcha check of the order on the Delhi HC Order Portal before publish; the Dec 3 and Dec 5 outcomes are unknown.
+
+## Revision after CE reviews 6245774120 and 6245808670 (2026-12-08)
+
+- L59 opens on the roar again (0f54369 wording); "hinting since November" and "That baritone has outlived the man" are cut.
+- The "different song from Phantom Ferrari" line is cut (unsourced).
+- The point that the likeness right dies with the person is kept only in the nut and the California paragraph. L75 is narrowed to the Sushant Singh Rajput ruling. Verma's contract reading stays only in L77, and its long sentence is split.
+- L79 opens on California law; "Michael Jackson's story shows the other version" is cut, and Jackson is named in full at first reference.
+- Ledger: the F29 Copy line now matches the new sentence, and F30 to F33 are marked CUT.
+- Then applied review 6245837633 (supersedes earlier ones): L75 opens the Rajput sentence with "The Delhi High Court said as much in 2023"; L79 opens "California law runs the other way" and closes on the recordings fight without restating the split; F30 to F33 marked UNUSED and F32's Copy note updated. Before pushing, I checked that every line cut by reviews 6245667343, 6245668350, 6245774120, 6245808670 and 6245837633 is absent from the body.

@@ -110,3 +110,7 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 - 2026-12-08 ~11:18 AM America/Chicago: Content Editor review of PR #41 (review 6245668350, overall 7.5, Revise) applied to the local draft (content/ready-for-review/20261208-bc-20261208-01-sidhu-moose-wala-voice-who-owns-it.md). MJ paragraph rebuilt on the publicity right (estate was behind the 2014 projection; Optimum kept the right to approve future uses); Cascio tracks and July 2022 streaming pull cut. Ending credits The Hindu's reviewer. Opening referent fixed; London DJ aside cut; nut states the split, contract reading framed as Verma's; court paragraph split, "John Doe & Ors." cut; two bridge sentences cut; Section 19 cut to one clause tied to "Phantom Ferrari"; SEO title and meta rebuilt on the three-uses angle. Research packet updated (dropped MJ material marked UNUSED). Status stays READY_FOR_REVIEW. Nothing pushed, merged or published; no outreach.
 
 - 2026-12-08 ~11:25 AM CT: CE review 6245774120 (7.5) fixes applied: unsourced "different song" line cut; L75 opens on the copyright/personality split attributed to Verma (S17), "this week" -> "on December 8". Status stays READY_FOR_REVIEW.
+
+- 2026-12-08 ~11:30 AM CT: CE review 6245808670 fixes applied (regressions restored, ledger F29 updated and F30-F33 marked CUT, say-each-idea-once). Status stays READY_FOR_REVIEW.
+
+- 2026-12-08 ~11:35 AM CT: CE review 6245837633 fixes applied. Status stays READY_FOR_REVIEW.
