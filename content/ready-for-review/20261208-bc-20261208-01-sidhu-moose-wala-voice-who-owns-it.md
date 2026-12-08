@@ -32,15 +32,15 @@ Fred again.. played Moose Wala's vocals at his first India show on 5 Dec; the Sa
 
 ## Central angle
 
-The crowd knew the voice at once, but the law splits it into separate rights (copyright in a sound recording that can be assigned and inherited, personality rights that Delhi courts say die with the person), so who controls Moose Wala's voice is unsettled. Shown through three uses in date order and one contrast with California.
+Three uses of Sidhu Moose Wala's voice in 2026, in date order: his family's hologram tour, Saga Music's "Phantom Ferrari" case in the Delhi High Court, and Fred again.. in Gurugram. The piece then separates copyright, which can pass to heirs or be assigned, from personality rights, which the Delhi High Court held are not heritable in the 2023 Sushant Singh Rajput film case, and sets that against California's posthumous right of publicity.
 
 ## Primary sources
 
-S1 to S4, S19, S22, S27 in `content/research/bc-20261208-01-20261208.md`.
+S1 to S4, S19, S22, S27, plus the father's quoted words in S28 and S29, in `content/research/bc-20261208-01-20261208.md`.
 
 ## Secondary sources
 
-S5 to S18, S20, S21, S23 to S26 in the packet.
+S5 to S18, S20, S21, S23 to S32, and Dawn Images (31 Jul 2026) for the "Pal Pal" credit, in the packet.
 
 ## Reporting / research notes
 
@@ -52,7 +52,7 @@ S5 to S18, S20, S21, S23 to S26 in the packet.
 
 ## Outline
 
-Cold open (Gurugram) > the point > Where the voice has been (Oct hologram, Nov Saga and court, Dec Fred's sample) > What the law can hold (India, then one Michael Jackson paragraph) > landing on the Gurugram screens.
+Gurugram open > the question > Bringing him back to the stage (October hologram tour) > The legal battle over "Phantom Ferrari" (November) > Fred again..'s unreleased collaboration (December) > Who owns the music after his death (copyright, the 2023 Sushant Singh Rajput ruling, Jaandi Vaar, Section 19) > How Michael Jackson's estate handled his return > close on the Gurugram screens.
 
 ## Full draft
 
@@ -62,7 +62,7 @@ The reviewer wasn't surprised: Moose Wala's “unmistakable baritone is practica
 
 More than four years after Moose Wala was killed in May 2022 at just 28 years old, his voice is still finding its way onto new records, into new genres and in front of sold-out crowds.
 
-In the span of three months in 2026, his family brought him back to arena stages as a hologram, a record label went to court over an unreleased song, and one of the biggest names in electronic music played his vocals to a field full of fans in Haryana.
+In the span of three months in 2026, his family brought him back to arena stages as a hologram, a record label went to court over an unreleased song, and one of the biggest names in electronic music played his vocals to a crowd in Haryana.
 
 All three moments speak to the staying power of Sidhu Moose Wala. But together, they also raise a complicated question: who gets to decide what happens to his music now that he's gone?
 
@@ -76,9 +76,7 @@ On October 9, 2026, the Signed to God tour opened at Toronto's Scotiabank Arena 
 
 The guest list included some of the biggest names in the Punjabi music scene, including AP Dhillon, Sunny Malton, Steel Banglez and AR Paisley.
 
-There was something particularly fitting about the tour opening in Canada. Moose Wala was based in Brampton, Ontario, for some of the formative years of his career, before becoming one of Punjabi music's most recognizable voices internationally.
-
-For the diaspora that watched his rise from Brampton to the global charts, the tour brought his music back to a stage that many fans never got the chance to see him occupy in person.
+Opening in Canada made sense. Moose Wala was based in Brampton, Ontario, for some of the formative years of his career (Billboard Canada). For fans there, the tour put him on a stage many of them never got to see him play in person.
 
 The idea of a hologram tour wasn't entirely new, either. His father, Balkaur Singh, told Billboard India that Moose Wala had discussed the possibility of performing concerts without being physically present before his death.
 
@@ -96,11 +94,11 @@ Moose Wala's parents, Balkaur Singh and Charan Kaur, objected, saying the label 
 
 Saga Music responded by taking the matter to the Delhi High Court.
 
-At the center of the dispute is a copyright assignment agreement that Saga Music says Moose Wala signed in 2020, nearly two years before his death. The label maintains that the agreement transferred rights to the sound recording of “Phantom Ferrari,” allowing it to release the track without seeking fresh permission from his parents.
+At the center of the dispute is a copyright assignment agreement that Saga Music says Moose Wala signed in 2020. The label maintains that the agreement transferred rights to the sound recording of “Phantom Ferrari,” allowing it to release the track without seeking fresh permission from his parents.
 
 The parents have kept their preliminary objections, including whether the case should be heard by the Delhi High Court.
 
-During the November 18 hearing, Saga Music's senior advocate, Akhil Sibal, argued that the label had acquired the rights in perpetuity, while Moose Wala was still alive.
+During the November 18 hearing, Saga Music's senior advocate, Akhil Sibal, argued that the label had acquired the rights in perpetuity, while Moose Wala was still alive, according to Law Chakra.
 
 Justice Manoj Jain, however, cautioned the label against making assumptions about the family's intentions.
 
@@ -124,9 +122,7 @@ In early December, Billboard India reported that the British producer had sample
 
 Fans in Gurugram finally got to hear him play the collaboration on December 5.
 
-Moose Wala built his sound at the intersection of Punjabi folk music and hip-hop. Hearing that same voice over Fred again..'s electronic production puts his music in a different setting without losing what made it recognizable in the first place.
-
-It also speaks to how far Punjabi music has travelled. A producer from London can bring a Punjabi vocalist into an electronic set, and the biggest reaction of the night can belong to an artist who has been gone for four years.
+Moose Wala built his sound at the intersection of Punjabi folk music and hip-hop. Over Fred again..'s production, it still sounds like Moose Wala. A London producer put a Punjabi vocalist in an electronic set, and the loudest roar of the night went to an artist who has been gone for four years.
 
 The collaboration remains unreleased, with an official title, release date and credits yet to be confirmed. Details of the licensing arrangement have not been made public.
 
@@ -174,19 +170,17 @@ And while California explicitly recognizes inheritable posthumous publicity righ
 
 ## The Voice That Outlived the Artist
 
-Back in Gurugram, the moment didn't last. Moose Wala's footage appeared on the screens at Leisure Valley, the roar went up, and before it had peaked, The Hindu's reviewer noted, Fred was already thanking the crowd.
+Back in Gurugram, the moment didn't last. Moose Wala's footage appeared on the screens at Leisure Valley, the roar went up, and just as the crowd was losing itself in the moment, The Hindu's reviewer noted, Fred started thanking everyone.
 
 In Toronto and Vancouver, fans had filled arenas to see Moose Wala return to the stage. In Delhi, lawyers were arguing over an agreement Saga says he signed in 2020. And in Gurugram, his voice was finding a new home in electronic music.
 
 For his parents, there's a legacy to protect. For record labels and collaborators, there's a catalogue of music governed by agreements, copyrights and creative possibilities. For fans, there's still the anticipation of hearing a Sidhu Moose Wala verse they've never heard before.
 
-The difficult part is making room for all three without losing sight of the artist at the center of it.
-
 More than four years after his death, Sidhu Moose Wala's music is still reaching new stages. Who gets to decide where it goes next is still an open question.
 
 ## Facts requiring final verification
 
-- [ ] 3 Dec order and 5 Dec mediation outcome (unknown; copy says only "listed" and "no outcome has been reported"). Re-check before publish.
+- [ ] 3 Dec order and 5 Dec mediation outcome (unknown; copy says the matter was listed for those dates and "no final resolution has been confirmed"). Re-check before publish.
 - [ ] Any announcement of a title, release date or credit for Fred's track before publish.
 - [ ] Any family statement on the Gurugram set before publish.
 - [ ] Order (S1) re-verified on the DHC Order Portal by a human (captcha).
@@ -222,9 +216,9 @@ Sidhu Moose Wala, Fred again.., Phantom Ferrari, Saga Music, Delhi High Court, P
 
 ## Social captions
 
-- Instagram/feed: Gurugram roared the moment Sidhu Moose Wala came up on Fred again..'s screens. A hologram tour, a court case over "Phantom Ferrari" and Indian law say owning that voice is harder. Link in bio.
-- X: The crowd knew Sidhu Moose Wala's voice instantly. Who owns it is a harder question.
-- Newsletter: Three places Moose Wala's voice turned up in 2026, and what the Delhi High Court's own order says about the fight over "Phantom Ferrari".
+- Instagram/feed: Sidhu Moose Wala's voice is back: a hologram tour, a court fight over "Phantom Ferrari" and Fred again.. in Gurugram. Who gets to decide what happens to his music is still open. Link in bio.
+- X: Who owns Sidhu Moose Wala's music now? A hologram tour, a court case and Fred again.. in Gurugram.
+- Newsletter: A hologram tour, Saga's fight over "Phantom Ferrari" and Fred again.. in Gurugram, and what Indian law does and doesn't say about who controls the music.
 
 ## Featured-image concept
 
@@ -236,35 +230,6 @@ No images cleared. Suggest a type-led card (headline over a dark field, a wavefo
 
 ---
 
-## Self-check and scores (writer's own, against STYLE.md rubric; revised after CE review 6245668350)
+## Note on this draft (2026-12-08)
 
-| Area | Score | Note |
-| --- | --- | --- |
-| Voice | 8 | Signposting bridges cut ("The sharpest lines were spoken", "Fred's track sits outside all of that", "So heirs fight over recordings"), the opening has a referent, the court paragraph is split, the ending credits The Hindu. |
-| Accuracy and sourcing | 9 | Every fact and quote is in the packet and string-matched; oral remarks labelled as press-reported; the nut's contract reading is framed as Verma's ("If that's right"). |
-| Structure | 8 | Scene, the point, three uses in date order, law, one MJ contrast on the publicity right, landing on the screens. |
-| Originality | 8 | The 18 Nov order's own wording carries the court beat: "sound recording", "full track" and "without prejudice to their rights and contentions and all preliminary objections", plus the court's 3 and 5 Dec listings. The LiveLaw overlap on the law half remains; the SEO title no longer mirrors it. |
-| Overall | 8 | |
-
-Originality cap: cleared by the order (S1) and cause lists (S2, S3), primary documents we pulled and read ourselves, whose wording carries the November beat.
-
-Read-aloud and unslop scan after revision: dashes 0; "according to" 0; "which" 0; "not just" 0; "desi" 0; no "falls somewhere between them"; no London aside; no Cascio or streaming-pull material. The Hindu is named twice on purpose: once in the open and once in the ending, as the credit the CE asked for. Law Chakra, Billboard India and LiveLaw are each named once.
-
-## Note for the Content Editor (after revision, review 6245668350)
-
-- **MJ paragraph:** rebuilt on the publicity right. California law lets heirs inherit a dead celebrity's name, voice and likeness for 70 years, and at the 2014 Billboard Music Awards the estate was behind the projection through Optimum Productions, the estate-owned company that kept "the right to approve all future uses". The Cascio tracks and the July 2022 streaming pull are cut. We don't say the estate invoked 3344.1, and we don't say the estate "approved" the 2014 show (unverified; the 8-K speaks of approval of future uses).
-- **Ending:** credited to The Hindu's reviewer, using your wording ("before it had peaked"), and it still lands on the screens at Leisure Valley.
-- **Nut:** the London aside is cut. The nut now states the split: a recording can be assigned and inherited, but in India the right to a person's voice and likeness dies with them. The reading that the strongest claim may sit with whoever holds the contract he signed while alive is moved to the law section and framed as Verma's, conditional on the agreement holding.
-- **What's original:** the signed order of 18 Nov (S1) and the court's 3 and 5 Dec cause lists. The copy still quotes the order's "sound recording", "full track" and "without prejudice to their rights and contentions and all preliminary objections". "John Doe & Ors." is cut.
-- **Risky claims:** "knew instantly" rests on The Hindu's eyewitness line that the roar came "the moment" the footage appeared; the Sibal and Jain lines are oral and attributed to Law Chakra; "no outcome has been reported" for 3 and 5 Dec; "The track Fred played is still unreleased" rests on India Today ("teasing an unreleased track").
-- **Packaging:** the SEO title is now "Three Places Sidhu Moose Wala's Voice Turned Up in 2026, and Why the Rights Are Split", built on our three-uses angle instead of mirroring LiveLaw's "Who Owns Dead Singer's Voice?". The meta is updated to match. The H1 stays Aziz's locked headline.
-- **Still open:** a human captcha check of the order on the Delhi HC Order Portal before publish; the Dec 3 and Dec 5 outcomes are unknown.
-
-## Revision after CE reviews 6245774120 and 6245808670 (2026-12-08)
-
-- L59 opens on the roar again (0f54369 wording); "hinting since November" and "That baritone has outlived the man" are cut.
-- The "different song from Phantom Ferrari" line is cut (unsourced).
-- The point that the likeness right dies with the person is kept only in the nut and the California paragraph. L75 is narrowed to the Sushant Singh Rajput ruling. Verma's contract reading stays only in L77, and its long sentence is split.
-- L79 opens on California law; "Michael Jackson's story shows the other version" is cut, and Jackson is named in full at first reference.
-- Ledger: the F29 Copy line now matches the new sentence, and F30 to F33 are marked CUT.
-- Then applied review 6245837633 (supersedes earlier ones): L75 opens the Rajput sentence with "The Delhi High Court said as much in 2023"; L79 opens "California law runs the other way" and closes on the recordings fight without restating the split; F30 to F33 marked UNUSED and F32's Copy note updated. Before pushing, I checked that every line cut by reviews 6245667343, 6245668350, 6245774120, 6245808670 and 6245837633 is absent from the body.
+This is the ChatGPT base Aziz confirmed, with the light revise from reviews 6247310260 and 6247311894. The body is an explainer: a Gurugram open, three uses in date order (the hologram tour, "Phantom Ferrari," Fred again..), the copyright and personality split with the 2023 Sushant Singh Rajput ruling, one California contrast, and a close on the screens. Sibal's and Jain's lines from the November 18 hearing are both attributed to Law Chakra. Cut from the body: "nearly two years before his death," "a field," the Brampton-to-the-charts line, "before it had peaked," and the closing kicker. S28 to S32 and Dawn Images are in the source lists. Still open before publish: the December 3 and December 5 outcomes, any title for Fred's track, any family statement, and a human check of the November 18 order on the Delhi High Court portal. No WordPress draft until Aziz says so.
