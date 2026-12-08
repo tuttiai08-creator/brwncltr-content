@@ -1,12 +1,13 @@
 # bc-20261208-02-fred-again-india-tour-artists
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-08
 - updated: 2026-12-08
 - beat: Fashion / design (secondary: music, diaspora creatives)
 - story_type_hypothesis: Feature (people behind the look). A diaspora designer and an Old Delhi hand-painted poster artist shaped the visual identity of a British DJ's first India run. Not a merch drop write-up.
 - recommendation: pursue
 - blocked_reason:
+- plan_path: content/state/bc-20261208-02-plan.md
 - research_path:
 - draft_path:
 - review_path:
@@ -94,3 +95,5 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 
 - 2026-12-08: NEW. Logged from the Dec 1–8 competitor gap scan. Duplicate check: full-text `git grep` across every remote branch and all PR heads #1–#38 for "Kunel," "Kafeel," "Nike cricket," "Fred again." No matches. Started from main `e43fd8d`.
 - 2026-12-08 9:37 AM America/Chicago: Owner Aziz, BRWNCLTR Newsroom: "lets do all 3, can we continue?" Treated as explicit owner approval for all three picks. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change.
+- 2026-12-08 before 11:09 AM America/Chicago: Owner Aziz approved this ID in the Newsroom room and okayed doing it after bc-20261208-01 (per the Newsroom parent). Discovery PR #39 merged (2052e66); main at df90b32. Preflight passed: ID on main, status APPROVED_FOR_RESEARCH, not advanced.
+- 2026-12-08 ~11:14 AM America/Chicago: Content Manager planning stage run for this ID only. Story plan saved at `content/state/bc-20261208-02-plan.md`. Status PLAN_READY_FOR_APPROVAL. Recommendation: APPROVE PLAN, with Aziz's interview decision as the condition for 8+ (no interview caps at 7). Tour dates verified against fredagain.com and BookMyShow (Mumbai 8 and 9 Dec, Bengaluru 12 and 13 Dec; The Hindu and the BMS FAQ list one night per city, not different dates). Corrections to the scan: Kafeel has been covered in depth by others since June; the shirt shows Sold Out on Nike India on 8 Dec; Gaur's birthplace, base and Animal founder role are confirmed by his gallery and studio pages. Waiting for Aziz. No research packet, draft, ready-for-review file or WordPress item created. No outreach. Nothing pushed or merged.
