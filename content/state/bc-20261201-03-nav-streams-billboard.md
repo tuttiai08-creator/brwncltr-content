@@ -1,15 +1,15 @@
 # bc-20261201-03-nav-streams-billboard
 
-- status: APPROVED_FOR_RESEARCH
+- status: READY_FOR_REVIEW
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Music / people to know (evergreen numbers and US chart history)
 - story_type_hypothesis: Feature (people-to-know / chart explainer). Not a news hit. Not a résumé.
 - recommendation: pursue
 - blocked_reason:
-- research_path:
+- research_path: content/research/bc-20261201-03-20261201.md
 - draft_path:
-- review_path:
+- review_path: content/ready-for-review/20261201-bc-20261201-03-nav.md
 - sensitive: "First" claims and the "brown boy" line. Usable only as Nav's own line or as the Complex 21 July 2017 title/frame (Paul Thompson and Julian Berman). That Complex article is not Aziz's lost house piece. Do not attribute it to him. No unattributed first. No representation-win frame. No as-a-South-Asian frame. Jay Sean's "first South Asian Hot 100 No. 1" stays attributed to Billboard (19 Nov 2024) and to Jay Sean himself. Do not treat it as settled against Freddie Mercury. Do not make it ours.
 - classification: NEW
 - source_type: owner approval (Aziz, BRWNCLTR Newsroom, 2026-12-01 ~1:32 PM America/Chicago)
@@ -138,3 +138,4 @@ Access: no interview requests and no outreach. Not contacted. The questions belo
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, BRWNCLTR Newsroom, ~1:25 PM America/Chicago. Discovery-only. Started from main `b79ab7e` (PR #34 merged). Checked `content/state/` on main and on open PR branches fetched the same day: #35 plan/20261201-bc-20261201-01, #33 research/20261124-bc-20261124-01, #32 discovery/20261124-december-watch, #31 discovery/20261124-baiju-reframe, #30 research/20261124-bc-20261124-02, #29 discovery/20261124-poorna-reframe, #28 cursor/wp-draft-update-7efb, #27 discovery/20261124-nithya-raman, #26 refresh/20261117-bc-20260830-01, #25 refresh/20261117-bc-20260901-09, #24 style/style-guide, #23 cursor/rewrite-20261117-bc-20260830-02-5561, #22 cursor/rewrite-bc-20260901-10-8e07, #21 research/20261117-bc-20261117-02, #20 research/20261117-bc-20261117-03, #19 plan/20261117-bc-20261117-01, #18 discovery/20261117-approved-three, #17 cursor/wp-packet-h2-taxonomy-1ad9, #16 voice/20261013-revision-notes, #15 plan/20261012-bc-20261012-01, #14 research/20261011-bc-20261011-01, #12 discovery/20260906-fresh-slate, #4 discovery/20260901-second-cycle. No `bc-20261201-03` file existed. This ID was free. `bc-20261124-03` is Unaccustomed Earth on #32 (`content/state/bc-20261124-03-unaccustomed-earth.md`). Different ID. Not edited. No Nav candidate on main `content/state/`. `bc-20260906-09` on #12 mentions NAV as a festival headliner and was left alone. Not RESEARCHING. Not APPROVED_FOR_RESEARCH. No research packet, draft, or ready-for-review file. Recommendation pursue does not authorize research until the owner approves this ID. The ~1:26 PM "decide among yourselves" note is not that approval.
 - 2026-12-01 ~1:32 PM America/Chicago: Owner explicitly approved this ID in the Newsroom. Also said include the most-streams angle, and write both Nimmala and Nav. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Nimmala (`bc-20261201-02`) was not edited. Still not on main until PR #36 is merged. Content Manager stays one ID at a time; Nimmala plan is first; do not start Nav until this file is on current main.
+- 2026-12-01: Content Manager filed the draft and research packet. Status READY_FOR_REVIEW. Owner one-time approval through a complete draft (Newsroom, about 1:46 PM America/Chicago) and go about 1:50 PM. Locked frame was the plan. Content Editor pre-write was Go, with adjusts; adjusts applied. Kworb re-pulled 1:47 PM and 2:02 PM CT, identical to the seed. No original interview or quote. Likely Content Editor cap of 7. Not merged. Not published. Interviews still held. Not a restore of the lost Bluehost piece.
