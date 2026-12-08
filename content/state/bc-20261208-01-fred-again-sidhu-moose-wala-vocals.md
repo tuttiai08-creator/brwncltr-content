@@ -1,6 +1,6 @@
 # bc-20261208-01-fred-again-sidhu-moose-wala-vocals
 
-- status: PLAN_READY_FOR_APPROVAL
+- status: READY_FOR_REVIEW
 - created: 2026-12-08
 - updated: 2026-12-08
 - beat: Music (secondary: diaspora life and identity, Punjabi music in the UK and India)
@@ -8,9 +8,9 @@
 - recommendation: pursue
 - blocked_reason:
 - plan_path: content/state/bc-20261208-01-plan.md
-- research_path:
-- draft_path:
-- review_path:
+- research_path: content/research/bc-20261208-01-20261208.md
+- draft_path: moved to review_path (no copy left in content/drafts/)
+- review_path: content/ready-for-review/20261208-bc-20261208-01-sidhu-moose-wala-voice-who-owns-it.md
 - sensitive: Death (Sidhu Moose Wala was shot dead on 29 May 2022, per The Tribune) and an ongoing legal dispute (Saga Music v. the family, Delhi High Court, sent to mediation 18 Nov 2026 per LiveLaw). Handle-with-care topics in the brief. Do not retell the killing. Do not take a side in the label-versus-family dispute. Do not imply Fred again.. lacked permission.
 - classification: NEW
 - source_type: owner approval (Aziz, BRWNCLTR Newsroom, 2026-12-08 9:37 AM America/Chicago)
@@ -103,3 +103,6 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 - 2026-12-08 10:25 AM America/Chicago: Plan revised after Content Editor notes on PR #40 (cap at 7; family-silence overstated). (1) Primary court record added to `content/state/bc-20261208-01-plan.md`: signed Delhi HC order of 18.11.2026 read in full, CS(OS) 1026/2026, *Saga Music Private Limited v. John Doe & Ors.*, CNR DLHC010547192026; 3 Dec and 5 Dec Delhi HC cause lists opened (listed 3 Dec, Court No. 42, item 21; listed for mediation 5 Dec). The 3 Dec outcome was not found. (2) Fact fix: "family silence is not a position" replaced with "no family statement on the Fred set has been found"; the parents' undertaking ran only to 3 Dec. (3) Headline swap (old alternate 1 now recommended; old recommendation moved to alternates; old alternate 7 dropped), outline reordered (Gurugram open, the point, What Gurugram heard, family's own stage, family line and label paper, law, landing), landing ends on the Gurugram screens. Status remains PLAN_READY_FOR_APPROVAL. No article drafted, no outreach, nothing merged or pushed.
 
 - 2026-12-08 ~10:45 AM America/Chicago: Owner REVISE PLAN (Aziz) received via the Newsroom parent. Headline direction: crowd cheered the voice, law has not settled who may use it; structure walks where the voice has been used (hologram Oct, Saga single and court Nov, Fred's sample Dec); contrast with Michael Jackson outside India. Content Editor limits MJ to one paragraph after the India law section. Aziz then picked and locked the headline "The Crowd Knew Sidhu Moose Wala's Voice Instantly. Who Owns It Is a Harder Question." Plan updated in `content/state/bc-20261208-01-plan.md`: locked headline, dek, SEO title and slug aligned, alternates, core angle, why, outline, MJ sources (rows 17 to 22), Verification item 17 (including that the Cascio vocal question was never ruled on as fact). Status remains PLAN_READY_FOR_APPROVAL. No article drafted, no outreach, nothing pushed or merged.
+
+- 2026-12-08 10:56 AM America/Chicago: APPROVED_FOR_DRAFT. Owner approval of the plan given by Aziz in the BRWNCLTR Newsroom room at 10:56 AM CT; PR #40 squash-merged to main as df90b32. Locked headline unchanged.
+- 2026-12-08 ~11:08 AM America/Chicago: DRAFTING, then READY_FOR_REVIEW. Research packet written as the factual contract (content/research/bc-20261208-01-20261208.md): 27-row source ledger (URL, date, PRIMARY/SECONDARY, retrieved 2026-12-08), FACT/INTERPRETATION ledger, every quote string-matched to saved source text. 3 Dec hearing and 5 Dec mediation outcomes retried: still UNKNOWN (listings only; 4, 7, 9 Dec lists do not list the case; 8 Dec list 404; case status captcha-gated, not attempted); kept out of the copy. Gurugram crowd detail and hologram dates re-verified. Draft (970 words) written to content/ready-for-review/20261208-bc-20261208-01-sidhu-moose-wala-voice-who-owns-it.md with the locked headline and the merged outline, SEO block, self-score (V8 A9 S8 O8) and a pre-write note for the Content Editor. Waiting for Content Editor review and owner. Nothing pushed, merged or published; no outreach; no WordPress item.
