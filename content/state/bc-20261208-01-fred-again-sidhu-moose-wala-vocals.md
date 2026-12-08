@@ -1,12 +1,13 @@
 # bc-20261208-01-fred-again-sidhu-moose-wala-vocals
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-08
 - updated: 2026-12-08
 - beat: Music (secondary: diaspora life and identity, Punjabi music in the UK and India)
 - story_type_hypothesis: Explainer / analysis. Who controls a late star's unreleased vocals, using Fred again..'s Dec 5 Gurugram moment as the peg and the Saga Music "Phantom Ferrari" dispute as context. Not a concert review. Not an allegation.
 - recommendation: pursue
 - blocked_reason:
+- plan_path: content/state/bc-20261208-01-plan.md
 - research_path:
 - draft_path:
 - review_path:
@@ -95,3 +96,6 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 
 - 2026-12-08: NEW. Logged from the Dec 1–8 competitor gap scan. Duplicate check: full-text `git grep` across every remote branch and all PR heads #1–#38 for "Fred again," "Moose Wala"/"Moosewala." Only incidental mentions: `bc-20261201-03` (Nav) lists Sidhu Moose Wala among names on "other Billboard charts," and a Diljit research file on branch `refresh/20261117-bc-20260830-01` notes a reviewer who said Diljit's "God Bless" "subtly pays tribute to the late Punjabi rap icon Sidhu Moosewala." Different stories. No existing ID reused. Started from main `e43fd8d`.
 - 2026-12-08 9:37 AM America/Chicago: Owner Aziz, BRWNCLTR Newsroom: "lets do all 3, can we continue?" Treated as explicit owner approval for all three picks. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change.
+
+
+- 2026-12-08: PR #39 merged to main (merge commit 2052e66, 16:08 UTC). Preflight on main: this per-ID file present with status APPROVED_FOR_RESEARCH (not advanced); the 20260901 production queue does not list this ID, so no queue current-status change. Content Manager planning stage run for this ID only. Story plan saved at `content/state/bc-20261208-01-plan.md`. Status PLAN_READY_FOR_APPROVAL. Recommendation: APPROVE PLAN (owner picks headline; originality may cap at 7 with no interview). Waiting for Aziz. No research packet, draft, ready-for-review file or WordPress item created. No outreach.
