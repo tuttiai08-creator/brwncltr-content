@@ -1,4 +1,4 @@
-# The Crowd Knew Sidhu Moose Wala's Voice Instantly. Who Owns It Is a Harder Question.
+# Who Owns Sidhu Moose Wala's Music? From Hologram Tours to Fred again..
 
 ## Packet metadata
 
@@ -14,7 +14,7 @@
 
 ## Proposed headline
 
-The Crowd Knew Sidhu Moose Wala's Voice Instantly. Who Owns It Is a Harder Question. (locked by Aziz, 2026-12-08)
+Who Owns Sidhu Moose Wala's Music? From Hologram Tours to Fred again..
 
 Dek: A hologram tour, a label's single in court and a DJ's unreleased track have put Sidhu Moose Wala's voice back in front of fans this year. Indian law has no simple answer on who controls it.
 
@@ -56,29 +56,133 @@ Cold open (Gurugram) > the point > Where the voice has been (Oct hologram, Nov S
 
 ## Full draft
 
-At his first show in India, at Leisure Valley in Gurugram on December 5, Fred again.. announced a special new collaboration, and the moment Sidhu Moose Wala came up on the screens, the crowd let out what The Hindu's reviewer called the loudest roar of the night. The reviewer wasn't surprised: Moose Wala's "unmistakable baritone is practically a rite of passage for anyone looking to claim Delhiite credentials."
+At his first show in India, at Leisure Valley Ground in Gurugram on December 5, Fred again.. introduced a new collaboration featuring Sidhu Moose Wala. As footage of the late Punjabi rapper appeared on the screens, the British producer got what The Hindu's reviewer described as the loudest reaction of the night.
 
-Moose Wala, the Punjabi rapper and singer, was shot dead in May 2022 at 28, and his team has kept releasing his songs since. In 2026 his voice turned up in three places. His family put him on arena stages as a hologram in October, a label went to the Delhi High Court in November to release a song he recorded, and in December a British producer played him to a field in Haryana. The crowd hears one voice, but the rights behind it don't sit with one person: a recording can be assigned and inherited, while in India the right to a person's voice and likeness dies with them.
+The reviewer wasn't surprised: Moose Wala's “unmistakable baritone is practically a rite of passage for anyone looking to claim Delhiite credentials.”
 
-## Where the voice has been
+More than four years after Moose Wala was killed in May 2022 at just 28 years old, his voice is still finding its way onto new records, into new genres and in front of sold-out crowds.
 
-The first stage was the family's own. The Signed to God tour opened at Scotiabank Arena in Toronto on October 9 and played Rogers Arena in Vancouver on October 15, both sold out, with Moose Wala performing as a hologram and AP Dhillon among the guests who joined him. On October 18 his father, Balkaur Singh, postponed the rest of the tour, citing the protests in Punjab, and promised fans he would "bring your brother Sidhu Moose Wala to you in an even bigger and better way."
+In the span of three months in 2026, his family brought him back to arena stages as a hologram, a record label went to court over an unreleased song, and one of the biggest names in electronic music played his vocals to a field full of fans in Haryana.
 
-A month later Saga Music posted a teaser for "Phantom Ferrari," and the fight over Moose Wala's recordings moved to a courtroom. Balkaur Singh and Moose Wala's mother, Charan Kaur, said the label was putting the song out "without our permission or authorisation," and Saga sued. The order Justice Manoj Jain signed on November 18 sets out the label's side: a Copyright Assignment Agreement from 2020 "in respect to the sound recording titled 'Phantom Ferrari'." The label also describes a teaser for a "full track" announced for November 13, and says the father threatened to have the teaser taken down. The parents' lawyer agreed to mediation and promised they would make no further statements or moves that inflamed things before the next hearing, and he had the court record that this was "without prejudice to their rights and contentions and all preliminary objections." Those objections include whether the Delhi High Court should be hearing the case at all.
+All three moments speak to the staying power of Sidhu Moose Wala. But together, they also raise a complicated question: who gets to decide what happens to his music now that he's gone?
 
-Saga's senior advocate, Akhil Sibal, told the court "I have an assignment in perpetuity. It was assigned to me when he was alive," and Justice Jain cautioned the label: "Let us not brand them as if they are extortionists. They might be just sentimental only," Law Chakra reported from the hearing. The order sent the case to a senior mediator. The court's own lists put it back before Justice Jain on December 3 and in front of the mediator on December 5, and no outcome has been reported. Nobody has ruled on whether the 2020 agreement is valid.
+The crowd hears one voice, but the rights behind it don't necessarily sit with one person. Copyright can be transferred or inherited, while Indian courts have taken a different approach to the rights surrounding a person's identity after death.
 
-The track Fred played is still unreleased, with no title or release date announced, though Billboard India reported in November that he had sampled Moose Wala's vocals over an electronic track. No statement from Moose Wala's family about the Gurugram set has surfaced.
+## Bringing Sidhu Moose Wala Back to the Stage
 
-## What the law can hold
+The first stage was the family's own.
 
-Copyright can pass to a dead artist's heirs, Delhi advocate Nisha Verma noted in LiveLaw on December 8, while Indian courts have generally held that personality rights don't. The Delhi High Court said as much in 2023, when Sushant Singh Rajput's father tried to stop a film about his son: the actor's rights to privacy, publicity and personality "are not heritable. They died with the death of SSR."
+On October 9, 2026, the Signed to God tour opened at Toronto's Scotiabank Arena before heading to Vancouver's Rogers Arena on October 15. Both shows sold out, with Moose Wala appearing onstage as a hologram alongside his original vocals.
 
-In 2022 the family went to court in Mansa and got the release of "Jaandi Vaar" blocked. Verma points out that case had no proven lifetime assignment in it. Only the rights Moose Wala still held when he died could pass to his parents, and if the 2020 agreement is genuine and valid, she wrote, he may already have transferred them. Under Section 19, an assignment like the one over "Phantom Ferrari" only counts if it is written and signed and spells out the rights, term, territory and royalty.
+The guest list included some of the biggest names in the Punjabi music scene, including AP Dhillon, Sunny Malton, Steel Banglez and AR Paisley.
 
-California law runs the other way: it makes a dead celebrity's name, voice and likeness property heirs can inherit for 70 years. When the so-called hologram of Michael Jackson performed "Slave to the Rhythm" at the 2014 Billboard Music Awards, the estate was behind it, through Optimum Productions, the estate-owned company that contracted the projection's producer and kept "the right to approve all future uses" of his likeness. In India, Moose Wala's family and his label are fighting over his recordings.
+There was something particularly fitting about the tour opening in Canada. Moose Wala was based in Brampton, Ontario, for some of the formative years of his career, before becoming one of Punjabi music's most recognizable voices internationally.
 
-Back in Gurugram, the moment lasted a few minutes. The footage came up on the screens at Leisure Valley, the roar went up, and before it had peaked, The Hindu's reviewer noted, Fred was already thanking the crowd.
+For the diaspora that watched his rise from Brampton to the global charts, the tour brought his music back to a stage that many fans never got the chance to see him occupy in person.
+
+The idea of a hologram tour wasn't entirely new, either. His father, Balkaur Singh, told Billboard India that Moose Wala had discussed the possibility of performing concerts without being physically present before his death.
+
+On October 18, Singh announced that the remaining tour dates would be postponed amid ongoing protests in Punjab following the killing of anti-drug activist Parvinder Singh Jhota.
+
+He apologized to fans in Calgary and the United States, promising to “bring your brother Sidhu Moose Wala to you in an even bigger and better way.”
+
+Less than a month later, the question of who could release his music would move from the stage to a courtroom.
+
+## The Legal Battle Over “Phantom Ferrari”
+
+In November, Saga Music posted a teaser for “Phantom Ferrari,” a track featuring Moose Wala that the label says it planned to release in full on November 13.
+
+Moose Wala's parents, Balkaur Singh and Charan Kaur, objected, saying the label was proceeding “without our permission or authorisation.”
+
+Saga Music responded by taking the matter to the Delhi High Court.
+
+At the center of the dispute is a copyright assignment agreement that Saga Music says Moose Wala signed in 2020, nearly two years before his death. The label maintains that the agreement transferred rights to the sound recording of “Phantom Ferrari,” allowing it to release the track without seeking fresh permission from his parents.
+
+The parents have kept their preliminary objections, including whether the case should be heard by the Delhi High Court.
+
+During the November 18 hearing, Saga Music's senior advocate, Akhil Sibal, argued that the label had acquired the rights in perpetuity, while Moose Wala was still alive.
+
+Justice Manoj Jain, however, cautioned the label against making assumptions about the family's intentions.
+
+“Let us not brand them as if they are extortionists. They might be just sentimental only,” the judge said, according to Law Chakra.
+
+Both sides agreed to mediation, and the parents' lawyer undertook that the family would refrain from further statements or actions that could escalate the dispute before the next hearing, without giving up their legal objections.
+
+The court subsequently listed the matter for December 3, with mediation listed for December 5.
+
+As of December 8, no final resolution has been confirmed. The validity of the 2020 agreement remains central to the dispute.
+
+The distinction here matters. Moose Wala's parents can inherit rights to his music, but that doesn't automatically give them ownership of every recording he ever made. If he transferred certain rights during his lifetime, those rights may already belong to someone else.
+
+## Fred again.. and Sidhu Moose Wala's Unreleased Collaboration
+
+While the dispute over “Phantom Ferrari” was playing out in Delhi, Moose Wala's voice was about to reach an entirely different audience.
+
+Fred again.. had already been experimenting with Punjabi music before his India tour. During a July 2026 livestream with Mexican group Latin Mafia, he sampled “Pal Pal” by Afusic and Ali Soomro, featuring Talwiinder.
+
+In early December, Billboard India reported that the British producer had sampled Moose Wala's vocals over an electronic track in November.
+
+Fans in Gurugram finally got to hear him play the collaboration on December 5.
+
+Moose Wala built his sound at the intersection of Punjabi folk music and hip-hop. Hearing that same voice over Fred again..'s electronic production puts his music in a different setting without losing what made it recognizable in the first place.
+
+It also speaks to how far Punjabi music has travelled. A producer from London can bring a Punjabi vocalist into an electronic set, and the biggest reaction of the night can belong to an artist who has been gone for four years.
+
+The collaboration remains unreleased, with an official title, release date and credits yet to be confirmed. Details of the licensing arrangement have not been made public.
+
+There is no established connection between Fred again..'s collaboration and the ongoing dispute over “Phantom Ferrari.” They are separate developments, each illustrating a different way Moose Wala's music continues to circulate after his death.
+
+## Who Owns Sidhu Moose Wala's Music After His Death?
+
+To understand the dispute, it helps to separate ownership of an artist's music from ownership of their identity.
+
+Copyright protects creative works, including sound recordings, lyrics and musical compositions. Personality rights, sometimes referred to as publicity rights in a commercial context, concern the use of someone's identity, including their name, image, voice and likeness.
+
+The two are not interchangeable, and they don't necessarily follow the same rules after an artist dies.
+
+In a December 8 analysis for LiveLaw, Delhi advocate Nisha Verma explained that copyright can pass to an artist's legal heirs, while Indian courts have generally treated personality rights differently.
+
+In 2023, the Delhi High Court addressed this distinction when the father of late Bollywood actor Sushant Singh Rajput sought to stop the continued distribution of a film inspired by his son's life.
+
+The court held that Rajput's rights to privacy, publicity and personality “are not heritable. They died with the death of SSR.”
+
+That ruling doesn't mean that anyone is free to use a deceased artist's recordings or likeness without restriction. Copyright, contractual agreements and other legal protections can still apply.
+
+For Moose Wala's family, the dispute over “Phantom Ferrari” is not their first legal battle involving his unreleased music.
+
+In 2022, the family successfully sought to block the release of “Jaandi Vaar” through a court in Mansa, Punjab. As Verma points out, that case did not involve a proven copyright assignment made during Moose Wala's lifetime.
+
+The alleged 2020 agreement makes the “Phantom Ferrari” dispute different.
+
+Under Sections 18 and 19 of India's Copyright Act, an artist who owns a copyright can transfer some or all of those rights. The law requires a written, signed agreement identifying the work and sets out requirements concerning the scope, duration, territory and financial terms of the assignment.
+
+Whether Saga Music's agreement satisfies those requirements, and exactly which rights it covers, remain questions in the dispute.
+
+## How Michael Jackson's Estate Handled His Return to the Stage
+
+In California, the law approaches a deceased celebrity's commercial identity differently.
+
+Under California Civil Code Section 3344.1, qualifying personality rights, including rights associated with a celebrity's name, voice and likeness, can be transferred or inherited and receive statutory protection for up to 70 years after death, subject to certain exceptions.
+
+One of the most recognizable examples of a posthumous performance came at the 2014 Billboard Music Awards, when a digital projection of Michael Jackson performed “Slave to the Rhythm.”
+
+The performance was organized through Optimum Productions, a company owned by Jackson's estate, which contracted the production company and retained approval rights over future uses of his likeness under that arrangement.
+
+The comparison is particularly relevant to Moose Wala's hologram tour. Both productions allowed fans to experience an artist's stage presence after their death. But the legal frameworks governing their music and likeness are different.
+
+And while California explicitly recognizes inheritable posthumous publicity rights for qualifying personalities, Indian courts have generally approached those rights as personal to the individual, as the Delhi High Court did in the 2023 Sushant Singh Rajput ruling.
+
+## The Voice That Outlived the Artist
+
+Back in Gurugram, the moment didn't last. Moose Wala's footage appeared on the screens at Leisure Valley, the roar went up, and before it had peaked, The Hindu's reviewer noted, Fred was already thanking the crowd.
+
+In Toronto and Vancouver, fans had filled arenas to see Moose Wala return to the stage. In Delhi, lawyers were arguing over an agreement Saga says he signed in 2020. And in Gurugram, his voice was finding a new home in electronic music.
+
+For his parents, there's a legacy to protect. For record labels and collaborators, there's a catalogue of music governed by agreements, copyrights and creative possibilities. For fans, there's still the anticipation of hearing a Sidhu Moose Wala verse they've never heard before.
+
+The difficult part is making room for all three without losing sight of the artist at the center of it.
+
+More than four years after his death, Sidhu Moose Wala's music is still reaching new stages. Who gets to decide where it goes next is still an open question.
 
 ## Facts requiring final verification
 
@@ -90,11 +194,11 @@ Back in Gurugram, the moment lasted a few minutes. The footage came up on the sc
 
 ## SEO title
 
-Three Places Sidhu Moose Wala's Voice Turned Up in 2026, and Why the Rights Are Split
+Who Owns Sidhu Moose Wala's Music? From Hologram Tours to Fred again..
 
 ## Meta description
 
-A hologram tour, a label in court over "Phantom Ferrari" and Fred again..'s Gurugram set: three places his voice turned up this year, and why the rights are split.
+A hologram tour, Saga Music's Delhi High Court case over "Phantom Ferrari" and Fred again..'s unreleased collaboration: who owns Sidhu Moose Wala's music now?
 
 ## Slug
 
@@ -102,7 +206,7 @@ sidhu-moose-wala-voice-who-owns-it
 
 ## Excerpt
 
-A hologram tour, a label's single in court and a DJ's unreleased track have put Sidhu Moose Wala's voice back in front of fans this year. Indian law has no simple answer on who controls it.
+A hologram tour, a Delhi High Court fight over "Phantom Ferrari" and Fred again..'s unreleased collaboration show how Sidhu Moose Wala's music lives on. Who owns it now?
 
 ## Category
 
