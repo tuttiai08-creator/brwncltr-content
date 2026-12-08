@@ -1,12 +1,13 @@
 # bc-20261208-01-fred-again-sidhu-moose-wala-vocals
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-08
 - updated: 2026-12-08
 - beat: Music (secondary: diaspora life and identity, Punjabi music in the UK and India)
 - story_type_hypothesis: Explainer / analysis. Who controls a late star's unreleased vocals, using Fred again..'s Dec 5 Gurugram moment as the peg and the Saga Music "Phantom Ferrari" dispute as context. Not a concert review. Not an allegation.
 - recommendation: pursue
 - blocked_reason:
+- plan_path: content/state/bc-20261208-01-plan.md
 - research_path:
 - draft_path:
 - review_path:
@@ -95,3 +96,10 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 
 - 2026-12-08: NEW. Logged from the Dec 1–8 competitor gap scan. Duplicate check: full-text `git grep` across every remote branch and all PR heads #1–#38 for "Fred again," "Moose Wala"/"Moosewala." Only incidental mentions: `bc-20261201-03` (Nav) lists Sidhu Moose Wala among names on "other Billboard charts," and a Diljit research file on branch `refresh/20261117-bc-20260830-01` notes a reviewer who said Diljit's "God Bless" "subtly pays tribute to the late Punjabi rap icon Sidhu Moosewala." Different stories. No existing ID reused. Started from main `e43fd8d`.
 - 2026-12-08 9:37 AM America/Chicago: Owner Aziz, BRWNCLTR Newsroom: "lets do all 3, can we continue?" Treated as explicit owner approval for all three picks. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change.
+
+
+- 2026-12-08: PR #39 merged to main (merge commit 2052e66, 16:08 UTC). Preflight on main: this per-ID file present with status APPROVED_FOR_RESEARCH (not advanced); the 20260901 production queue does not list this ID, so no queue current-status change. Content Manager planning stage run for this ID only. Story plan saved at `content/state/bc-20261208-01-plan.md`. Status PLAN_READY_FOR_APPROVAL. Recommendation: APPROVE PLAN (owner picks headline; originality may cap at 7 with no interview). Waiting for Aziz. No research packet, draft, ready-for-review file or WordPress item created. No outreach.
+
+- 2026-12-08 10:25 AM America/Chicago: Plan revised after Content Editor notes on PR #40 (cap at 7; family-silence overstated). (1) Primary court record added to `content/state/bc-20261208-01-plan.md`: signed Delhi HC order of 18.11.2026 read in full, CS(OS) 1026/2026, *Saga Music Private Limited v. John Doe & Ors.*, CNR DLHC010547192026; 3 Dec and 5 Dec Delhi HC cause lists opened (listed 3 Dec, Court No. 42, item 21; listed for mediation 5 Dec). The 3 Dec outcome was not found. (2) Fact fix: "family silence is not a position" replaced with "no family statement on the Fred set has been found"; the parents' undertaking ran only to 3 Dec. (3) Headline swap (old alternate 1 now recommended; old recommendation moved to alternates; old alternate 7 dropped), outline reordered (Gurugram open, the point, What Gurugram heard, family's own stage, family line and label paper, law, landing), landing ends on the Gurugram screens. Status remains PLAN_READY_FOR_APPROVAL. No article drafted, no outreach, nothing merged or pushed.
+
+- 2026-12-08 ~10:45 AM America/Chicago: Owner REVISE PLAN (Aziz) received via the Newsroom parent. Headline direction: crowd cheered the voice, law has not settled who may use it; structure walks where the voice has been used (hologram Oct, Saga single and court Nov, Fred's sample Dec); contrast with Michael Jackson outside India. Content Editor limits MJ to one paragraph after the India law section. Aziz then picked and locked the headline "The Crowd Knew Sidhu Moose Wala's Voice Instantly. Who Owns It Is a Harder Question." Plan updated in `content/state/bc-20261208-01-plan.md`: locked headline, dek, SEO title and slug aligned, alternates, core angle, why, outline, MJ sources (rows 17 to 22), Verification item 17 (including that the Cascio vocal question was never ruled on as fact). Status remains PLAN_READY_FOR_APPROVAL. No article drafted, no outreach, nothing pushed or merged.
