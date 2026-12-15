@@ -86,47 +86,45 @@ Full log, with FACT / INTERPRETATION / UNRESOLVED, is `content/research/bc-20261
 
 Zohran Mamdani, New York's mayor, told Dazed, "There is no single New York City sound. You might hear Judah Weston and IsoKeys walking down the street, Kim Petras spilling out of someone's headphones on the subway, or Kolter coming through the speakers on the ride home."
 
-Dazed published the list under that quote on 11 December 2026. Solomon PM wrote it. The standfirst calls it an exclusive, and the piece says the ten are in no particular order. Curtis Waters, "Sleep Talking," is one of them. On his Bandcamp page the track is from Last Days of Disco, released 27 August 2026, produced and written by Curtis Waters and Decz, performed by Curtis Waters. Nepali Times, on 14 July 2020, wrote that he was born Abhi Bastakoti in Kathmandu. The list does not say why the song is on it.
+Dazed ran the list as an exclusive on 11 December, in no particular order. One of the ten is Curtis Waters, "Sleep Talking," by an artist Nepali Times says was born Abhi Bastakoti in Kathmandu.
 
-The record with Mamdani's own name in the credits is older than the list.
+In 2019 Mamdani wrote and directed a song about his grandmother, cast Madhur Jaffrey in it, and paid for it himself.
 
 ### He could not shake the chorus
 
-The person in "Nani" is his grandmother, Praveen Nair. In 2019, when he was 27, he told Deborah Cornelious at The Hindu that he had started freestyling about her and then could not drop it. "Weeks passed and I couldn't shake either the chorus or the general idea out of my head." He was still talking about Praveen Nair when he said, "She's played a big role in my life — a source of joy, wisdom, and love."
+The person in "Nani" is his grandmother, Praveen Nair. In 2019, when he was 27, Deborah Cornelious wrote in The Hindu that he started freestyling "like an idiot about my nani." "Weeks passed and I couldn't shake either the chorus or the general idea out of my head," he said. He was still talking about Praveen Nair when he said, "She's played a big role in my life — a source of joy, wisdom, and love."
 
-The Hindu's profile ran on 19 April 2019. The video was already up. On 1 April 2019 the Mr. Cardamom channel posted "Nani (starring Madhur Jaffrey)." The description credits Zohran Kwame Mamdani as director and as writer, and Magnus Thomson as producer. Raj Makhija engineered it. Anisha Nagarajan is the additional vocalist.
+The profile ran on 19 April 2019. The video was already up. On 1 April 2019 the Mr. Cardamom channel posted "Nani (starring Madhur Jaffrey)." Mamdani wrote it and directed it. Magnus Thomson produced it.
 
-Madhur Jaffrey is the woman in the video. He told The Hindu he reached her through the actor Poorna Jagannathan. "Madhur Jaffrey is an icon in the desi diaspora and beyond, not to mention a fantastic actor. To have her agree to star in this video was a dream come true." The Hindu says he paid for the video out of his savings, and that Jaffrey took home a yellow beret as payment. The photograph with the story puts the two of them at Patel Brothers, a grocery in New York.
+Madhur Jaffrey is the woman in the video. He told the paper he reached her through the actor Poorna Jagannathan. "Madhur Jaffrey is an icon in the desi diaspora and beyond, not to mention a fantastic actor. To have her agree to star in this video was a dream come true," he said. He paid for the video out of his savings, and Jaffrey took home a yellow beret as payment. The picture with the profile puts the two of them at Patel Brothers, a grocery in New York.
 
-He had already taken "young" off the rap name. "I'm 27 now so I thought it was a little ridiculous to call myself 'young' any more."
-
-The Hindu quotes a line from the record as "I'm 85-years old, 85-years gold." That line is the character Jaffrey is playing. Praveen Nair is the grandmother the song is about.
+Mamdani had already taken "young" off the rap name. "I'm 27 now so I thought it was a little ridiculous to call myself 'young' any more," he said.
 
 ### Young Cardamom and HAB, then a Disney soundtrack
 
-Before Mr. Cardamom, the name was Young Cardamom, with Abdul Bar Hussein, who records as HAB. The Hindu calls Hussein his best friend from Uganda, and says the two rapped in Luganda, English, Hindi, Swahili, Runyoro, and Nubi. On 5 September 2015 their channel uploaded "Kanda (Chap Chap)" and called it the debut single.
+Before Mr. Cardamom, the name was Young Cardamom, with Abdul Bar Hussein, who records as HAB. The paper calls Hussein his best friend from Uganda, and says the two rapped in Luganda, English, Hindi, Swahili, Runyoro, and Nubi. Their debut single, "Kanda (Chap Chap)," went up on 5 September 2015.
 
-"#1 Spice" is the song they made for Mira Nair's Queen of Katwe. DisneyMusicVEVO posted it on 23 September 2016. Spotify carries the same date, on Queen of Katwe (Original Motion Picture Soundtrack/Deluxe Edition), credited to Young Cardamom and Hab, ℗ 2016 Walt Disney Records. The Hindu reported that Mamdani also served as music supervisor on the film. He was born in Kampala. The Hindu describes him as the son of the Ugandan scholar Mahmood Mamdani and the filmmaker Mira Nair.
+"#1 Spice" is the song they made for Mira Nair's Queen of Katwe. It went up on 23 September 2016, on the film's Walt Disney Records soundtrack. The paper reported that Mamdani also served as music supervisor on the film. He was born in Kampala, the son of the Ugandan scholar Mahmood Mamdani and the filmmaker Mira Nair.
 
 Dazed, on 23 July 2026, wrote that he had been, in his words, a "C-List rapper" under the name Young Cardamom.
 
 ### "Tu Jhoom" is the morning song
 
-Nicholas Quah spoke to him by phone for Vulture. The piece ran on 30 April 2025 and again on 25 June. The song at the top of what he described is "Tu Jhoom," by Abida Parveen and Naseebo Lal.
+Nicholas Quah spoke to him by phone for Vulture. The piece first ran on 30 April 2025 and was updated on 25 June. The song at the top of what he described is "Tu Jhoom," by Abida Parveen and Naseebo Lal.
 
 "There are a few constants that I have, and one is the music I listen to every morning. There's a playlist I put on that has [this] song in particular by these two incredible Pakistani artists who I was actually introduced to by my election lawyer, Ali Najmi, of all people. [Laughs] It's a song that just transports me not only to another place but a whole different set of emotions. It's important, especially when you're in the throes of a campaign, to be able to step out of it even if it's just for five or six minutes, and that's what this song does every morning for me."
 
 In the 2019 interview he had named the soundtracks of Gully Boy and Udta Punjab on the playlist he was using then. "I've grown up with Hindi movies and music," he said. "They're definitely a big part of my life. My favourite films and songs make me feel at home, no matter where I may be at the time."
 
-On the 2026 Spotify Wrapped, Complex and The Indian Express agree on the fifth song. It is "Marijuana," by Shamoon Ismail. Dazed's July piece calls him "Pakistan's Shamoon Ismail." Spotify dates the track to his EP Cookie, 25 December 2018, and the copyright line is his.
+On the 2026 Spotify Wrapped, Shamoon Ismail's "Marijuana" was fifth, as Complex and The Indian Express both reported. Dazed's July piece calls him "Pakistan's Shamoon Ismail." The song is from his EP Cookie, released 25 December 2018.
 
 ### A film song in Brooklyn, a Panjabi MC remix on Broadway
 
-On 4 November 2025, at an election-night rally in Brooklyn, "Dhoom Machale," from the film Dhoom, played as he finished the victory speech. Sanya Jain reported it in Hindustan Times. He was on the stage with his wife, Rama Duwaji, and his mother, Mira Nair. The report does not name a singer.
+On 4 November 2025, at an election-night rally in Brooklyn, "Dhoom Machale," from the film Dhoom, played as he finished the victory speech. Sanya Jain reported it in Hindustan Times. He was on the stage with his wife, Rama Duwaji, and his mother, Mira Nair.
 
-On 1 January 2026, DJ mOma played the swearing-in and a block party along Broadway. Mike Snider, in USA Today, put Jay-Z's "Beware of the Boys" in that set: a remix of the 1998 song by the British-Indian artist Panjabi MC, itself a remix of a song performed by the Indian bhangra singer Labh Janjua. The same set included "Thari Mummy Ne Chawe Pawno Delhi Walo," by Bharatraj Masinia, a singer from Rajasthan, along with other Jay-Z songs, Stevie Wonder, and Bad Bunny. The Panjabi MC remix was one track in the set.
+On 1 January 2026, DJ mOma played the swearing-in and a block party along Broadway. Mike Snider, in USA Today, put Jay-Z's "Beware of the Boys" in that set: a remix of the 1998 song by the British-Indian artist Panjabi MC, itself a remix of a song performed by the Indian bhangra singer Labh Janjua. The same set included "Thari Mummy Ne Chawe Pawno Delhi Walo," by Bharatraj Masinia, a singer from Rajasthan, along with other Jay-Z songs, Stevie Wonder, and Bad Bunny.
 
-The Hindu's photograph is the grocery. Madhur Jaffrey stands with Mr. Cardamom at Patel Brothers. The beret she took home is yellow. The chorus he could not shake was about Praveen Nair.
+In the video, Madhur Jaffrey traipses all over New York, from street-side bodegas to a Halal food cart, dressed in a salwar kurta or a yellow hoody, a blunt between her red lips.
 
 ## Facts requiring final verification
 
