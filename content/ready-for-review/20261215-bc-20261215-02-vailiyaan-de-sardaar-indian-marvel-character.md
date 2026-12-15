@@ -94,7 +94,9 @@ Full log, with FACT / INTERPRETATION / UNRESOLVED, is `content/research/bc-20261
 
 NDTV asked Kevin Feige when an Indian character would become central to the Marvel Cinematic Universe. He told Arun Singh, "I hope soon. I hope soon for an Indian character, an Indian actor, and maybe an Indian sequence that we shoot there." He said it on December 11, the day Marvel released its India anthem, Vailiyaan De Sardaar.
 
-Avengers: Doomsday opens in Indian theaters on December 17, and Disney's US page lists December 18. Shashwat Sachdev wrote the anthem and Jasmine Sandlas sings it, which is the campaign running into those dates. The same week, Marvel teased Iman Vellani's return.
+Avengers: Doomsday opens in Indian theaters on December 17, and Disney's US page lists December 18. Shashwat Sachdev wrote the anthem and Jasmine Sandlas sings it. The same week, Marvel teased Iman Vellani's return.
+
+Variety India, on December 15, described India as "the only market with a standalone track for the film's promotions."
 
 ### A line for the India campaign
 
@@ -114,7 +116,7 @@ Jasmine Sandlas was born in Jalandhar. Indian Express, in a May 9 profile, repor
 
 From that apartment the family later moved to California, where her father worked as an interpreter, and the December 17 opening now has her voice on Marvel's India anthem.
 
-### Her chair, his character
+### Iman Vellani's chair
 
 Iman Vellani was born in Karachi. Her family moved to Canada when she was one, and she grew up in Markham, Ontario. The casting call got to her through an aunt. She told Elite Daily, "My aunt got sent the casting call through a WhatsApp forward chain. So she sent it to me."
 
@@ -152,7 +154,7 @@ Harish Patel told Cinema Express he plays Karun, Kingo's manager. That interview
 
 ### The Mandarin was an actor
 
-Iron Man 3 put the Mandarin on the posters. The man in the role was Trevor Slattery, a Liverpool actor hired to play him. Kingsley has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27, 2026. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
+Iron Man 3 put the Mandarin on the posters. The man in the role was Trevor Slattery, a Liverpool actor hired to play him. Ben Kingsley played him, and has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27, 2026. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
 
 "My father's father left Gujarat as a child and was shipwrecked on the shores of Zanzibar. He sent his son to be educated in England. So as a direct cultural influence, India's rather vague because it's two generations of migration we're talking about here."
 
