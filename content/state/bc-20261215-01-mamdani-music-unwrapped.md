@@ -1,15 +1,16 @@
 # bc-20261215-01-mamdani-music-unwrapped
 
-- status: APPROVED_FOR_RESEARCH
+- status: READY_FOR_REVIEW
 - created: 2026-12-15
 - updated: 2026-12-15
 - beat: Music (secondary: listening). Politics is background only.
-- story_type_hypothesis: Feature (musician and listener). His own records, the 2026 list, and earlier desi listening. Not a political profile. Not a playlist dump.
+- story_type_hypothesis: Feature (musician and listener). His own records, the 2026 list, and the listening he has described. Not a political profile. Not a playlist dump.
 - recommendation: pursue
 - blocked_reason:
-- research_path:
+- research_path: content/research/bc-20261215-01-20261215.md
+- plan_path: content/state/bc-20261215-01-plan.md
 - draft_path:
-- review_path:
+- review_path: content/ready-for-review/20261215-bc-20261215-01-zohran-mamdani-music-unwrapped.md
 - sensitive: politics and elections (handle-with-care). Public official. This candidate keeps politics to one line of background. Do not import "first Muslim mayor," "youngest," or a Heems-made-him-enter-politics line into the music piece. Track title "Marijuana" is a title, not a vice story.
 - classification: NEW
 - source_type: owner approval (Aziz, DM, 2026-12-15). Discovered by brwncltr Topic Researcher the same day.
@@ -17,7 +18,7 @@
 - research_difficulty: MEDIUM
 - confidence: medium
 - related: Approved in the same 2026-12-15 DM as `bc-20261215-02`. Different story. Keep separate IDs. An older repo mention of Mamdani is `bc-20260830-14` (RSS at MSG, politics, WATCH). Not this story. Do not merge them.
-- owner_constraint: No interview or outreach requests without Aziz's explicit go. Not contacted. Names under Open questions are not permission to contact anyone. No original interview is assumed. Do not invent a non-interview detail to clear an originality bar. Owner approval covers work up until a draft is created. It does not authorize a draft, a WordPress item, or a publish. Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish. Next step is Newsroom's. This file does not start a plan or a research packet.
+- owner_constraint: No interview or outreach. Not contacted. Names under Open questions are not permission to contact anyone. Aziz, 15 December 2026, about 1:23 PM CT, approved work up until a draft. At 2:30 PM CT the same day he said "drafted next," which authorizes the draft in this packet. It does not authorize WordPress, a publish, or editorial APPROVED. READY_FOR_REVIEW is the packet waiting on a human.
 
 ## Seed
 
@@ -119,8 +120,23 @@ Possible access if the owner later says go: Curtis Waters, Heems, HAB, DJ mOma.
 - Bandcamp page for "Sleep Talking" was not opened. Confirm the recording Complex named.
 - Dazed article 70688 and the Vulture music piece were not opened.
 
+## Answers, 2026-12-15 (planning pass)
+
+The questions above are the filing. The answers are from `content/research/bc-20261215-01-20261215.md`. Nothing below reopens them as unanswered.
+
+- The ten are closed. Dazed's article HTML, 11 December 2026, lists the same ten titles Complex printed on 13 December. Unranked. Dazed is the original.
+- "Tu Jhoom" is pinned. Vulture, Nicholas Quah, 30 April 2025, updated 25 June 2025. He names Abida Parveen and Naseebo Lal and calls them "two incredible Pakistani artists." It is in the draft.
+- "Dhoom Machale," 4 November 2025: Hindustan Times (Sanya Jain) names no singer. Yash Raj credits Sunidhi Chauhan on "Dhoom Machale" and Tata Young on "Dhoom Dhoom." Not picked. Not in the draft.
+- Heems: Village Voice, Jackson Connor, 20 July 2015, is the music page (Himanshu Suri, the album Eat Pray Thug). That page does not mention Mamdani. The sentence that does is the politics sentence. Held out of the draft.
+- "Sleep Talking": Bandcamp, from Last Days of Disco, released 27 August 2026, produced and written by Curtis Waters and Decz. Confirmed.
+- Dazed article 70688 (23 July 2026) and the Vulture piece were opened.
+- Wrapped No. 4 stays unresolved. Instagram story not opened. Complex says Sanam's "Lucky Ali." Parade, Der Spiegel, The Indian Express, and News18 say Lucky Ali's "O Sanam." Not in the draft.
+
 ## Log
 
 - 2026-12-15: NEW. Logged from the brwncltr Topic Researcher handoff. Freshness checked 2026-12-15. Pages listed under Sources seen were opened this filing. Started from main `df90b32`.
 - 2026-12-15: Duplicate check. Full-text search of `content/` for Mamdani, Marvel, Avengers, Doomsday, Dune, Sandlas, Vellani, Cardamom, Heems, Shamoon. "Mamdani" appears in `content/state/20260830-discovery-slate.md` under `bc-20260830-14` (RSS chief at MSG), a politics WATCH, not a music candidate. No per-ID music file. "Marvel" appears as Marvel Stadium, Melbourne, in the Diljit Wembley research and ready-for-review packets. Not Marvel Studios. No matches for Avengers, Doomsday, Dune, Sandlas, Vellani, Cardamom, Heems, or Shamoon. GitHub PR search for Mamdani, Doomsday, Sandlas, Vellani, Avengers, Marvel, Dune, and Cardamom returned no pull requests. Not the same stories.
 - 2026-12-15: Owner Aziz, DM: "continue with the Mamdani and Doomsday post. work with Newsroom to figure out the next step. You have my approval for everything up until a draft is created." Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. Approval stops before a draft. Outreach was not authorized. No research packet, plan, or draft in this change.
+- 2026-12-15: Research packet written at `content/research/bc-20261215-01-20261215.md`. Plan written at `content/state/bc-20261215-01-plan.md`. Recommendation APPROVE PLAN. Dazed's ten confirmed against Complex from the article HTML. "Tu Jhoom" pinned to Vulture. "Sleep Talking" pinned to Bandcamp. "Dhoom Machale" singer not pinned. Wrapped No. 4 not pinned. Heems pinned to the Village Voice as a music fact and held out of the copy. Original document: the 1 April 2019 "Nani" credit block.
+- 2026-12-15: Owner Aziz, 2:30 PM CT, in his words: "drafted next." Status set to APPROVED_FOR_DRAFT on the strength of that sentence. Not editorial APPROVED. Not a publish. No WordPress.
+- 2026-12-15: Draft written at `content/ready-for-review/20261215-bc-20261215-01-zohran-mamdani-music-unwrapped.md`. Status READY_FOR_REVIEW. No file under `content/drafts/`. bc-20261215-02 was not edited.
