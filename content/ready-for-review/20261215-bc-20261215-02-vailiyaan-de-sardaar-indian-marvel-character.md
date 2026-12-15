@@ -47,7 +47,7 @@ Full log, with FACT / INTERPRETATION / UNRESOLVED, is `content/research/bc-20261
 - NDTV, Arun Singh, 11 December 2026. Feige's hope, and Indian theaters on December 17. https://www.ndtv.com/entertainment/why-is-avengers-doomsday-releasing-in-india-ahead-of-the-us-kevin-feige-explains-to-ndtv-12448383
 - Disney Movies (US). December 18, 2026. https://movies.disney.com/avengers-doomsday
 - YouTube upload `KprwPtwmnKA`. Universal Music Group credit block. Released 2026-12-11. Composer Lyricist: Shashwat Sachdev. https://www.youtube.com/watch?v=KprwPtwmnKA
-- Adgully campaign note. Sachdev's "wrote this song with Disney" statement. December 17. https://www.adgully.com/post/24986/marvel-studios-unveils-vailiyaan-de-sardaar-a-brand-new-anthem-for-indian-fans
+- Adgully campaign note, about 11 December 2026 (page stamp "4 days ago" on 15 December; no calendar date printed). December 17 on that page is the film's India date. Sachdev's "wrote this song with Disney" statement. https://www.adgully.com/post/24986/marvel-studios-unveils-vailiyaan-de-sardaar-a-brand-new-anthem-for-indian-fans
 - Variety India, Ayushi Agrawal, 15 December 2026. Sachdev on Sandlas. https://varietyindia.com/shashwat-sachdev-composing-vailiyaan-de-sardar-avengers-doomsday-wanted-to-own-our-music-and-culture-exclusive/
 - Indian Express, 9 May 2026. Sandlas, Jalandhar, New York, California. https://indianexpress.com/article/entertainment/bollywood/jasmine-sandlas-story-america-childhood-struggle-father-death-alcohol-addiction-10681226/
 - Indian Express, 11 December 2026. Punjabi vocals, the "Here we go" cut, campaign. https://indianexpress.com/article/entertainment/hollywood/vailiyaan-de-sardaar-shashwat-sachdev-packs-a-powerful-punch-with-avengers-doomsdays-indian-theme-11001749/
@@ -88,21 +88,19 @@ Full log, with FACT / INTERPRETATION / UNRESOLVED, is `content/research/bc-20261
 2. The credit line, Sachdev's campaign quote, Sandlas from Jalandhar to New York to California.
 3. Vellani and Kamala Khan as two biographies, then the chair.
 4. The table, and what the rows actually cluster around.
-5. Trevor Slattery, then Soni's wish. Land on the video.
+5. Trevor Slattery, then Soni's wish. Land on December 17 and Feige's hope.
 
 ## Full draft
 
-Kevin Feige already had an answer on the day the anthem came out. He told NDTV's Arun Singh, "I hope soon. I hope soon for an Indian character, an Indian actor, and maybe an Indian sequence that we shoot there."
+NDTV asked Kevin Feige when an Indian character would become central to the Marvel Cinematic Universe. He told Arun Singh, "I hope soon. I hope soon for an Indian character, an Indian actor, and maybe an Indian sequence that we shoot there." He said it on December 11, the day Marvel released its India anthem, Vailiyaan De Sardaar.
 
-Avengers: Doomsday is in Indian theaters on December 17. Disney's US page lists December 18. The song out this week is Vailiyaan De Sardaar. It hit on December 11. Shashwat Sachdev's name is on the composer line, and Jasmine Sandlas is the voice up front.
-
-The other name in the week is on a chair.
+Avengers: Doomsday opens in Indian theaters on December 17, and Disney's US page lists December 18. Shashwat Sachdev wrote the anthem and Jasmine Sandlas sings it, which is the campaign running into those dates. The same week, Marvel teased Iman Vellani's return.
 
 ### A line for the India campaign
 
 Sachdev's statement, carried by the campaign note and by Indian Express, stops at the assignment. "When I wrote this song with Disney for the Avengers: Doomsday campaign in India, I wanted to give people a line they could sing to each other."
 
-The YouTube upload is plainer than the headlines. Universal supplied it. The copyright reads Marvel Music, Inc. The release line says December 11. Composer and lyricist: Shashwat Sachdev. Under his name are Jasmine Sandlas, Token, and Ellisar. The title on Apple and on that upload is the Hindi single version. Apple files it as a soundtrack, and the file runs 3 minutes and 13 seconds. Variety India's headline spells it Vailiyaan De Sardaar. Indian Express heard Punjabi vocals before the English rap. Token is the American hip-hop artist on the record.
+The official upload, supplied to YouTube by Universal Music Group and released December 11, credits Shashwat Sachdev as composer and lyricist, with Jasmine Sandlas, Token, and Ellisar as performers, and presents the song as a promo anthem for the India campaign. Indian Express heard Punjabi vocals open into an English rap, with Token, an American hip-hop artist, on the record, and Variety India's headline spells the title Vailiyaan De Sardaar.
 
 Times Now quoted a Marvel India post calling it a song for Indian fans, out now, for cinemas on December 17. Sachdev told Variety India he was already making music with Sandlas for his next film when this opportunity came through. On December 15 he told that paper what he hears in her.
 
@@ -114,7 +112,7 @@ Jasmine Sandlas was born in Jalandhar. Indian Express, in a May 9 profile, repor
 
 "We landed in New York. I didn't speak English. We used to live in a one-bedroom apartment which was a low-income home, and we were 6 people."
 
-The family later moved to California, and her father worked there as an interpreter. She was born in Jalandhar, and New York was the landing. California came after. The December 17 opening now has her on the India anthem.
+From that apartment the family later moved to California, where her father worked as an interpreter, and the December 17 opening now has her voice on Marvel's India anthem.
 
 ### Her chair, his character
 
@@ -134,6 +132,7 @@ The rows below are the screen credits this pass could tie to a page. Marvel.com 
 | 2021 | Harish Patel | Karun | Eternals | Cinema Express, 9 Nov 2021. Trade. No Marvel.com cast line found. |
 | 2022 | Iman Vellani | Kamala Khan / Ms. Marvel | Ms. Marvel | Marvel.com, 10 Dec 2020 |
 | 2022 | Saagar Shaikh | Aamir Khan | Ms. Marvel | Marvel.com, 14 June 2022 |
+| 2022 | Rish Shah | Kamran | Ms. Marvel | Marvel.com, 13 July 2022 |
 | 2022 | Zenobia Shroff | Muneeba Khan | Ms. Marvel | Marvel.com, 14 June 2022 |
 | 2022 | Mohan Kapur | Yusuf Khan | Ms. Marvel | Cast list spells Kapur. A 21 June 2022 Marvel.com story spells Kapoor and says he plays Yusuf. |
 | 2022 | Nimra Bucha | Najma | Ms. Marvel | On the Marvel.com cast list. Character name: Hollywood Reporter, 9 July 2022. |
@@ -143,9 +142,9 @@ The rows below are the screen credits this pass could tie to a page. Marvel.com 
 | 2023 | Iman Vellani | Kamala Khan / Ms. Marvel | The Marvels | Marvel.com, 10 Sep 2022 |
 | 2026 | Iman Vellani | Kamala Khan / Ms. Marvel | Avengers: Doomsday | CBC, 10 Dec 2026, quoting a Disney spokesperson. Not on Marvel.com's 8 Dec 2026 cast list. |
 
-Most of the table is one series. Vellani, her brother Aamir, her parents Muneeba and Yusuf, then the Karachi episodes: Hasan, Aisha, Najma, and Waleed. Sharmeen Obaid-Chinoy directed those episodes. The Hollywood Reporter calls her a Pakistani-Canadian filmmaker. She told The Hindu she rebuilt Karachi streets in Thailand, with artisans from India and Pakistan. Farhan Akhtar plays Waleed, leader of the Red Daggers. She also told The Hindu the language in the show is Urdu. Fawad Khan and Mehwish Hayat are Hasan and Aisha in the partition episode, in the Hollywood Reporter's captions.
+Most of the table is one series. Vellani, her brother Aamir, her parents Muneeba and Yusuf, and Kamran, then the Karachi episodes: Hasan, Aisha, Najma, and Waleed. Sharmeen Obaid-Chinoy directed those episodes. The Hollywood Reporter calls her a Pakistani-Canadian filmmaker. She told The Hindu she rebuilt Karachi streets in Thailand, with artisans from India and Pakistan. Farhan Akhtar plays Waleed, leader of the Red Daggers. She also told The Hindu the language in the show is Urdu. Fawad Khan and Mehwish Hayat are Hasan and Aisha in the partition episode, in the Hollywood Reporter's captions.
 
-Eternals is the other cluster. Reuters called Kumail Nanjiani a Pakistani-American actor. Marvel.com cast him as Kingo. In the studio's own preview he describes learning a Bollywood dance for the part, after telling director Chloé Zhao he didn't think he could do one. On November 3, 2021, before Ms. Marvel had premiered, Indian Express called Kingo the MCU's first South Asian superhero.
+Eternals is the other cluster. Reuters called Kumail Nanjiani a Pakistani-American actor. Marvel.com lists him as Kingo. In the studio's own preview he describes learning a Bollywood dance for the part, after telling director Chloé Zhao he didn't think he could do one. On November 3, 2021, before Ms. Marvel had premiered, Indian Express called Kingo the MCU's first South Asian superhero.
 
 "I can't represent every South Asian person in the world, because we're all completely different, right?"
 
@@ -153,7 +152,7 @@ Harish Patel told Cinema Express he plays Karun, Kingo's manager. That interview
 
 ### The Mandarin was an actor
 
-Iron Man 3 put the Mandarin on the posters. The man in the role was Trevor Slattery, a Liverpool actor hired to play him. Kingsley has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
+Iron Man 3 put the Mandarin on the posters. The man in the role was Trevor Slattery, a Liverpool actor hired to play him. Kingsley has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27, 2026. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
 
 "My father's father left Gujarat as a child and was shipwrecked on the shores of Zanzibar. He sent his son to be educated in England. So as a direct cultural influence, India's rather vague because it's two generations of migration we're talking about here."
 
@@ -161,7 +160,7 @@ Manish Dayal, who played Vijay Nadeer on Agents of S.H.I.E.L.D., told Decider in
 
 "I wish I was in 'Doomsday,' but with this commercial campaign, I get to be a little bit a part of it, so I said, 'Sure, I happily will do it.'"
 
-In the anthem video, Doctor Doom steps into the frame. The line that comes in is "Here we go, another round." Then Jasmine Sandlas takes the vocal.
+On December 17, Avengers: Doomsday opens in India. Disney's US page lists December 18. An Indian character at the center of the MCU is still the hope Feige left with NDTV.
 
 ## Facts requiring final verification
 
@@ -175,7 +174,7 @@ In the anthem video, Doctor Doom steps into the frame. The line that comes in is
 - Ellisar. Named on the credit line. No bio used.
 - UK release, December 16 on Disney UK. Not in the draft.
 - Studio letterhead on the Deadpool films and on Across the Spider-Verse. Not in the draft. Soni's quote is.
-- Heritage for Zenobia Shroff, Mohan Kapur, Saagar Shaikh, Rish Shah, and Nimra Bucha, beyond the roles Marvel or THR name. No nationality adjective was added for them.
+- Heritage for Zenobia Shroff, Mohan Kapur, Saagar Shaikh, Rish Shah, and Nimra Bucha, beyond the roles Marvel or THR name. No nationality adjective was added for them. Rish Shah is Kamran on Marvel.com, 13 July 2022, and is in the table. Azhar Usman is on the cast line; Najaf is only on IMDb and Wikipedia, so he is not in the table.
 - Marvel India Instagram, seen only as Times Now's quotation.
 - Image rights. Unresolved for publication.
 
