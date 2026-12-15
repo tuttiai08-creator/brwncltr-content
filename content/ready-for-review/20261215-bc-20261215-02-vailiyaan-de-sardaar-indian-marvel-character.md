@@ -126,8 +126,6 @@ On December 10 she was co-hosting Marvel's Countdown to Avengers: Doomsday podca
 
 She has already played Kamala twice under Marvel's own credits. The series Ms. Marvel premiered on June 8, 2022. The Marvels opened on November 10, 2023, with Marvel.com billing her as Kamala Khan / Ms. Marvel. That film's cast list brings Zenobia Shroff, Mohan Kapur, and Saagar Shaikh back with her.
 
-The rows below are the screen credits this pass could tie to a page. Marvel.com where it names the actor and the role. A trade page where Marvel's site does not.
-
 | Year | Actor | Character | Title | Credit |
 | --- | --- | --- | --- | --- |
 | 2021 | Kumail Nanjiani | Kingo | Eternals | Marvel.com, 4 Nov 2021 |
@@ -150,15 +148,15 @@ Eternals is the other cluster. Reuters called Kumail Nanjiani a Pakistani-Americ
 
 "I can't represent every South Asian person in the world, because we're all completely different, right?"
 
-Harish Patel told Cinema Express he plays Karun, Kingo's manager. That interview is the credit. Marvel's Eternals cast list, as published, names the ten Eternals and does not name him.
+Harish Patel told Cinema Express he plays Karun, Kingo's manager. Marvel's published Eternals cast list does not name him.
 
 ### The Mandarin was an actor
 
-Iron Man 3 put the Mandarin on the posters. The man in the role was Trevor Slattery, a Liverpool actor hired to play him. Ben Kingsley played him, and has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27, 2026. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
+Iron Man 3 put the Mandarin on the posters. Ben Kingsley played Trevor Slattery, a Liverpool actor hired to play him, and has stayed with that character: the one-shot All Hail the King, Shang-Chi, and Marvel Television's Wonder Man, which premiered on January 27, 2026. In April 2013, talking to Hindustan Times before the film opened in India, he described the family line behind his own name.
 
 "My father's father left Gujarat as a child and was shipwrecked on the shores of Zanzibar. He sent his son to be educated in England. So as a direct cultural influence, India's rather vague because it's two generations of migration we're talking about here."
 
-Manish Dayal, who played Vijay Nadeer on Agents of S.H.I.E.L.D., told Decider in November 2022 that he still wanted an Indian-American character in the MCU. Karan Soni is in Marvel's Assemble Your Night ads around Doomsday. Variety India also has him as the voice of Pavitr Prabhakar, the Indian Spider-Man, in Spider-Man: Across the Spider-Verse. He told that paper where the ads leave him.
+Manish Dayal, who played Vijay Nadeer on Agents of S.H.I.E.L.D., told Decider in November 2022, "I also want to bring an Indian American MCU character to the world." Karan Soni is in Marvel's Assemble Your Night ads around Doomsday. Variety India also has him as the voice of Pavitr Prabhakar, the Indian Spider-Man, in Spider-Man: Across the Spider-Verse. He told that paper where the ads leave him.
 
 "I wish I was in 'Doomsday,' but with this commercial campaign, I get to be a little bit a part of it, so I said, 'Sure, I happily will do it.'"
 
