@@ -1,13 +1,14 @@
 # bc-20261215-02-doomsday-south-asian-marvel
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-15
 - updated: 2026-12-15
 - beat: Film / entertainment (secondary: music)
 - story_type_hypothesis: Feature (news open, sourced timeline). The Doomsday India track, Jasmine Sandlas's path as reported, Iman Vellani's reported return, then South Asian actors through Marvel with studio labels kept. Not a film review. Not an unsourced cast list.
 - recommendation: pursue
 - blocked_reason:
-- research_path:
+- research_path: content/research/bc-20261215-02-20261215.md
+- plan_path: content/state/bc-20261215-02-plan.md
 - draft_path:
 - review_path:
 - sensitive: death and health in the Sandlas profile (father's death; her account of drinking), as Indian Express reported on 9 May 2026 from a podcast. Not the lede. Do not retell it beyond that article. Do not treat it as advice. "First" claims stay attributed or get cut. Politics is not this story.
@@ -124,19 +125,24 @@ Access: No interview or outreach requests without Aziz's explicit go. Not contac
 
 Possible access if the owner later says go: Jasmine Sandlas, Shashwat Sachdev, Iman Vellani, Karan Soni, Mohan Kapur, Zenobia Shroff.
 
-- India theatrical date. Handoff says 17 December 2026. Disney and Variety say 18 December 2026 with no India line. Pin before use.
-- Track release date. Handoff says 10 December 2026. Not in the Variety India page opened today. Pin to the platform page.
-- Official title spelling if a Spotify, YouTube, or Marvel India page differs from Variety India's "Vailiyaan De Sardaar."
-- Each timeline credit above, with studio (MCU, Sony, Netflix, or other) on the sentence. Drop or mark unverified any name that has no page.
-- Manish Dayal. Verify or cut.
+Planning pass 2026-12-15 resolved or parked these. Detail, URLs, and FACT / INTERPRETATION / UNRESOLVED labels are in `content/research/bc-20261215-02-20261215.md`. The discovery wording above this section is the 15 December filing and is not rewritten.
+
+- India theatrical date. Resolved for a lede as 17 December 2026: NDTV, Adgully's campaign note, Times Now quoting Marvel India, IGN India, Indian Express (11 December). US date remains 18 December 2026 on Disney Movies. BookMyShow 17 December showtimes appeared in search; a direct fetch was Cloudflare-blocked. Do not say India is first in the world. UK 16 December (Times Now only) stays unused.
+- Track release date. Resolved as 11 December 2026 on the YouTube credit line ("Released on: 2026-12-11") and iTunes `releaseDate` `2026-12-11T12:00:00Z`. The handoff's 10 December is not the label date.
+- Title spelling. Variety India headline: "Vailiyaan De Sardaar." YouTube and Apple: "Vailiyaan de Sardaar," billed Hindi Single Version. Variety URL uses "sardar." Use the headline spelling in display type and cite the platform title beside it.
+- "Sachdev" is Shashwat Sachdev, composer and lyricist on the Universal / Marvel Music credit line. Singers on that line: Jasmine Sandlas, Token, Ellisar. Promo anthem, not established as a scene in the film. Not a Sony Music India release.
+- Manish Dayal. Verified and kept to one clause: Vijay Nadeer on *Agents of S.H.I.E.L.D.*, his words to Decider, 9 November 2022. Not a *Doomsday* role. Parminder Nagra was not opened. Cut.
 - Pacino Khan stays omitted.
-- Indian Express "first South Asian superhero" line on Nanjiani: find the article and attribute, or skip.
-- Disney cast page vs Variety on Vellani. Note the lag. Do not add names from memory to fill it.
-- Hollywood Reporter (Agnee) and Indian Express (Rahman *Endgame*) were not opened. Variety India already states both. Open them before quoting Agnee or Rahman beyond that sentence.
-- *Ms. Marvel* ensemble list was not checked against a primary. Wikipedia and Mashable were not opened.
+- Indian Express "first South Asian superhero" line on Nanjiani: found (Kshitij Rawat, 3 November 2021). Attribute and date, or skip. Do not make it ours. Reuters the day before uses the same "first" and calls him Pakistani-American.
+- Disney cast page vs Variety on Vellani. Re-fetched 15 December: she is still absent; Kathryn Newton and Hailee Steinfeld are present. CBC, 10 December: a Disney spokesperson said the chair means she will appear. Note the lag. Do not add other *Doomsday* names.
+- Iman Vellani's role is Kamala Khan / Ms. Marvel, from the chair reveal (Variety, 10 December) plus that spokesperson line. Extent of the part is still unclear (CBC). Not "the only South Asian" in the cast.
+- Ben Kingsley: Trevor Slattery, Marvel.com (*Iron Man 3*, *All Hail the King*, *Shang-Chi*, *Wonder Man*). Heritage: his 10 April 2013 Hindustan Times answer (grandfather left Gujarat; two generations). Not "Gujarati father" as a birthplace. The Times, 2000: born Yorkshire; rejected India as homeland.
+- Hollywood Reporter (Agnee) and Indian Express (Rahman *Endgame*) were still not opened. Variety India's 15 December sentence already names both, plus G. V. Prakash Kumar, Banjaare, and Sanam. Do not quote past that sentence.
+- *Ms. Marvel* ensemble: Marvel.com cast line (search fetch; direct fetch timed out) plus The Hindu, 14 July 2022, on Obaid-Chinoy, Farhan Akhtar, and Fawad Khan. Mehwish Hayat's character name is a Hollywood Reporter caption still to re-check before draft. Samina Ahmad/Ahmed spelling unresolved. Zenobia Shroff, Mohan Kapur, Saagar Shaikh, Rish Shah: on the cast line; heritage not sourced; no nationality adjective. Netflix-era names (Sacha Dhawan, Jay Ali, Amber Rose Revah), Divian Ladwa, Asif Ali, and Irrfan's character name were not verified past a wiki or a listicle. Parked. Out of the outline.
 
 ## Log
 
 - 2026-12-15: NEW. Logged from the brwncltr Topic Researcher handoff. Freshness checked 2026-12-15. Pages listed under Sources seen were opened this filing. Started from main `df90b32`.
 - 2026-12-15: Duplicate check, same pass as `bc-20261215-01`. Full-text search of `content/` for Mamdani, Marvel, Avengers, Doomsday, Dune, Sandlas, Vellani, Cardamom, Heems, Shamoon. Incidental hits only: Mamdani in the 30 Aug 2026 slate under `bc-20260830-14` (RSS at MSG, politics), and Marvel Stadium in the Diljit Wembley packets. No Avengers, Doomsday, Dune, Sandlas, or Vellani candidate. GitHub PR search for those terms returned no pull requests.
 - 2026-12-15: Owner Aziz, DM: "continue with the Mamdani and Doomsday post. work with Newsroom to figure out the next step. You have my approval for everything up until a draft is created." Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. Approval stops before a draft. Outreach was not authorized. No research packet, plan, or draft in this change. Priority TIME-SENSITIVE. US date confirmed on Disney as 18 December 2026. India date 17 December not confirmed in the pages opened.
+- 2026-12-15: Planning stage only, on `plan/20261215-bc-20261215-02`, branched from `cursor/topic-state-mamdani-doomsday-9fe3` (PR #43, unmerged). Status PLAN_READY_FOR_APPROVAL. Not editorial APPROVED. Not a draft. Research packet: `content/research/bc-20261215-02-20261215.md`. Plan: `content/state/bc-20261215-02-plan.md`. Recommendation APPROVE PLAN. India 17 December 2026 pinned to NDTV, Adgully, Times Now's quotation of Marvel India, IGN, and Indian Express. US remains 18 December 2026 on Disney Movies. Track label date 11 December 2026; Shashwat Sachdev is composer and lyricist on the Universal / Marvel Music credit line; promo anthem, not established as a scene. Vellani: chair plus a Disney spokesperson to CBC; Disney cast page still lags. Dayal verified and limited to one clause. Kingsley's Gujarat line is his grandfather's, sourced to Hindustan Times, 10 April 2013. Nanjiani "first" attributed to Indian Express, 3 November 2021, or cut. No outreach. `bc-20261215-01` not edited. Nothing under `content/drafts/` or `content/ready-for-review/`. The 2026-09-01 production queue does not list this ID and was not edited.
