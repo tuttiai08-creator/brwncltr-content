@@ -122,7 +122,7 @@ On 4 November 2025, at an election-night rally in Brooklyn, "Dhoom Machale," fro
 
 On 1 January 2026, DJ mOma played the swearing-in and a block party along Broadway. Mike Snider, in USA Today, put Jay-Z's "Beware of the Boys" in that set: a remix of the 1998 song by the British-Indian artist Panjabi MC, itself a remix of a song performed by the Indian bhangra singer Labh Janjua. The same set included "Thari Mummy Ne Chawe Pawno Delhi Walo," by Bharatraj Masinia, a singer from Rajasthan, along with other Jay-Z songs, Stevie Wonder, and Bad Bunny.
 
-On screen, Madhur Jaffrey wears "a salwar kurta or a yellow hoody," as the paper described it, a blunt at her lips, and she goes from bodegas to a halal cart. The yellow beret was her payment.
+On screen, Madhur Jaffrey wears what The Hindu called "a salwar kurta or a yellow hoody," a blunt at her lips, and she goes from bodegas to a halal cart. The yellow beret was her payment.
 
 ## Facts requiring final verification
 
