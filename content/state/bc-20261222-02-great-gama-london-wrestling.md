@@ -62,3 +62,4 @@ Unchanged from discovery (2026-12-22): audience 4, timeliness 2, cultural 4, ang
 - 2026-12-22: RESEARCHING → APPROVED_FOR_DRAFT. Enough sourced contemporary material to draft without invention. Outreach still OFF.
 - 2026-12-22: APPROVED_FOR_DRAFT → DRAFTING. Packet drafted from the research file only.
 - 2026-12-22: DRAFTING → READY_FOR_REVIEW. Completeness gate passed. Packet moved to content/ready-for-review/20261222-bc-20261222-02-great-gama-london-wrestling.md. draft_path: moved to review_path. Not APPROVED. Not published. WordPress not touched. `bc-20261222-01` not touched.
+- 2026-12-22: Content Editor review 6466898468 on PR #48 (7.5/10, revise light). Applied five fixes on the ready-for-review packet: cut unlogged Chicago/June and trade-fair details; kept *Sporting Life* “fiasco” once; polished L85/L91; smoothed 1928 audit-memo lines; added sentence-case subheads. Status remains READY_FOR_REVIEW. Not APPROVED. Not published.
