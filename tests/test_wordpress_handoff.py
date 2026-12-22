@@ -254,6 +254,45 @@ class HandoffTests(unittest.TestCase):
                 )
             self.assertIn("HTTPS", str(ctx.exception))
 
+    def test_full_draft_keeps_article_subheads(self):
+        text = """# Title
+
+## Full draft
+
+Opening paragraph.
+
+## A real section of the article
+
+More of the article.
+
+## Facts requiring final verification
+
+- [ ] one check
+
+## Slug
+
+keeps-subheads
+
+## Excerpt
+
+An excerpt.
+
+## Category
+
+Music
+
+## Proposed headline
+
+A headline
+"""
+        with tempfile.TemporaryDirectory() as raw:
+            path = Path(raw) / "packet.md"
+            path.write_text(text, encoding="utf-8")
+            packet = parse_packet(path)
+        self.assertIn("## A real section of the article", packet.body_markdown)
+        self.assertIn("More of the article.", packet.body_markdown)
+        self.assertNotIn("Facts requiring", packet.body_markdown)
+
     def test_payload_always_forces_status_draft(self):
         with tempfile.TemporaryDirectory() as raw:
             tmp = _write_repo(Path(raw))
