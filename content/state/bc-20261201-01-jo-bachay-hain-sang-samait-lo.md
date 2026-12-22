@@ -1,6 +1,6 @@
 # bc-20261201-01-jo-bachay-hain-sang-samait-lo
 
-- status: APPROVED_FOR_RESEARCH
+- status: PLAN_READY_FOR_APPROVAL
 - created: 2026-12-01
 - updated: 2026-12-01
 - beat: Film/TV/streaming (secondary: diaspora life, only as the audience for a Pakistani Urdu series)
@@ -86,7 +86,16 @@ Access: No interview requests and no outreach to Netflix, Momina Duraid, Angels 
 - 2009 *Khawateen Digest* serialization is HT only among pages opened. Do not treat it as confirmed by Ishtiaq's Dawn remarks.
 - India availability: re-check Netflix India and any on-record Netflix or ministry statement before anyone writes even a background clause. DESIblitz is not that statement.
 
+## Plan
+
+- plan_path: content/state/bc-20261201-01-jo-bachay-hain-sang-samait-lo-plan.md
+- plan_date: 2026-12-01 America/Chicago
+- recommendation: REVISE PLAN (wait until after Part 1 airs on 4 Dec 2026)
+- story_type: Feature (culture piece on the Humsafar-generation reunion). Not a ban explainer. Not a review until Part 1 is seen.
+- note: Plan filed for owner review. Recommendation is REVISE PLAN. Do not draft until the owner approves a revised plan after Part 1.
+
 ## Log
 
 - 2026-12-01: DISCOVERED from owner seed (Mode 2), Aziz, America/Chicago. Discovery-only. Checked `content/state/` on main and on open discovery/plan branches including December WATCH (#32), Baiju (#31), Nithya Raman (#27), Poorna reframe (#29), and approved-three (#18). No `bc-20261201-*` file existed. This ID was free. Not RESEARCHING. No research packet, draft, or ready-for-review file. Recommendation watch: premiere is 4 Dec, window is days, and the live lane is the fight we are not using.
 - 2026-12-01: Owner Aziz approved both IDs to move along ("lets move both along") and said pass on interviews until after the piece is published. Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. No research packet, plan, or draft in this change. Discovery PR still unmerged; Content Manager must not start until this PR is on main, and then one ID at a time, plan gate first.
+- 2026-12-01 (America/Chicago): Content Manager story plan only, after PR #34 merged to main (b79ab7e). Status PLAN_READY_FOR_APPROVAL. Recommendation REVISE PLAN: wait until after Part 1 airs on 4 Dec 2026; a pre-air draft would restate Dawn, Arab News, HT, the BBC, and The Independent, and is already behind 1 Dec screener coverage in The National and Khaleej Times. Owner's Humsafar-generation culture angle is kept. Discovery recommendation remains watch. No research packet, no article draft, no interviews or outreach. Plan PR opened against main, not merged.
