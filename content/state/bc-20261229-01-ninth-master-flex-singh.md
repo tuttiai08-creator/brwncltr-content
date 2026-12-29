@@ -1,15 +1,15 @@
 # bc-20261229-01-ninth-master-flex-singh
 
-- status: APPROVED_FOR_RESEARCH
+- status: READY_FOR_REVIEW
 - created: 2026-12-29
 - updated: 2026-12-29
 - beat: Film (secondary: diaspora action, UK Sikh)
 - story_type_hypothesis: Feature. Flex Singh wrote, directed, produced, and stars in *The Ninth Master*, a British martial-arts film whose lead is a London dishwasher. Focus on how Singh built the character around his Sikh values and made the film himself. Not a generic representation frame. Not a heritage brochure.
 - recommendation: pursue
 - blocked_reason:
-- research_path:
-- draft_path:
-- review_path:
+- research_path: content/research/bc-20261229-01-20261229.md
+- draft_path: moved to review_path
+- review_path: content/ready-for-review/20261229-bc-20261229-01-ninth-master-flex-singh.md
 - sensitive: Religion. Sikh identity and named Sikh principles (seva, Chardi Kala) are in Variety. Keep claims attributed. Singh's "world's first Sikh superhero film in the English language" line, as BBC quotes him, stays attributed. No unattributed "first." No heritage-brochure framing.
 - classification: NEW
 - source_type: owner approval (Aziz, DM, 2026-12-29). Discovered by brwncltr Topic Researcher (weekly competitor gap scan, Dec 22-29). Standing owner instruction (2026-12-22): Grok Bot manages the pipeline through draft creation with full approval; outreach/interview requests still need separate owner go-ahead.
@@ -17,7 +17,7 @@
 - research_difficulty: MEDIUM
 - confidence: medium
 - related: Approved in the same 2026-12-29 DM as `bc-20261229-02`. Different story. Keep separate IDs.
-- owner_constraint: No interview or outreach requests without Aziz's explicit go. Not contacted. Names under Open questions are not permission to contact anyone. No original interview is assumed. Do not invent a non-interview detail to clear an originality bar. Owner approval covers work through draft creation. Outreach still needs a separate go-ahead. Status is APPROVED_FOR_RESEARCH. That is not editorial APPROVED and not a publish. This file does not start a plan, a research packet, or a draft. Interview with Singh requires separate owner go-ahead. Without original reporting or an original quote, the STYLE.md scoring cap of 7 applies. STYLE.md is not on main; it sits on unmerged branch `style/style-guide` (PR #24). Numbered rule 7 in that file is "Attribute a company's own claims to the company." The 7 overall cap is the scoring line: without an original quote or a detail from our own reporting, a draft tops out at 7.
+- owner_constraint: No interview or outreach requests without Aziz's explicit go. Not contacted. Names under Open questions are not permission to contact anyone. No original interview is assumed. Do not invent a non-interview detail to clear an originality bar. Owner approval covers work through draft creation. Outreach still needs a separate go-ahead. Status READY_FOR_REVIEW is not editorial APPROVED and not a publish. WordPress not touched. Newsroom approval 2026-12-29: Aziz wrote "You have my approval for everything until i get a draft." Skip separate story-plan check-ins. Outreach/interviews OFF.
 
 ## Seed
 
@@ -49,6 +49,8 @@ Retrieved 2026-12-29.
 - https://www.theninthmaster.com/watch-now — official watch page. Warrior Pass £4.99: "Watch The Ninth Master worldwide with a one-time payment and unlimited streaming." Elite Pass £14.99. Master Pass £39.99, includes companion book *The Ninth Master: Way of a Warrior*. Does not mention Cappu or Prime Video.
 - https://www.amazon.co.uk/gp/video/detail/B0HJGQC2C8 — Prime Video UK storefront. "Rent HD £4.49." Directors: Flex Singh. Producers: Flex Singh. Cast: Flex Singh, Richard Chan, Marty Mummery, Amber Doig-Thorne, Angelika Morus. Studio listed: Filmhub. Runtime on this fetch: 1 h 56 min. Does not mention Cappu. This is the UK storefront only. US and Australia Prime Video pages were not opened this filing.
 - https://www.justwatch.com/us/movie/the-ninth-master — JustWatch US. Tracker, not a primary. "You can buy 'The Ninth Master' on Amazon Video as download or rent it on Amazon Video online." "There aren't any free streaming options for The Ninth Master right now." Page says it checked updates on December 18, 2026. US rent $1.99, buy $7.99 on that fetch. Synopsis on JustWatch: "a Sikh warrior is chosen." Do not treat JustWatch as confirmation of Variety's three-territory claim.
+
+Research run 2026-12-29 opened additional pages logged in `content/research/bc-20261229-01-20261229.md`, including Companies House 16776100 and 14212241, Cappu Films homepage, official cast-crew and trailer pages, Sky News and Brit Punjabi interviews, BBFC search (0 results), Nomis Census 2021, Sikh24 2021 short, Pukaar, Des Pardes, Birmingham Live, NE Londoner, Express & Star.
 
 Not opened this filing. Search hits only. Do not treat search snippets as retrieved:
 
@@ -103,18 +105,23 @@ Pursue is the discovery recommendation. Status is APPROVED_FOR_RESEARCH by owner
 
 Access: No interview or outreach requests without Aziz's explicit go. Not contacted. The questions below are not permission to contact anyone. Interview with Singh requires separate owner go-ahead.
 
-- Confirm Cappu Films international sales against a second independent primary or high-trust source (Cappu, FlexSingh Studios, Singh's own posts). Variety is the only opened page that says it.
-- Open US and Australia Prime Video storefronts. Variety's three-territory rent/buy claim is attributed to FlexSingh Studios. UK storefront opened; the other two did not.
-- Confirm director and producer credits on a primary besides Variety and the UK Prime Video page. BBC says wrote and starred, not directed or produced.
+- Confirm Cappu Films international sales against a second independent primary or high-trust source (Cappu, FlexSingh Studios, Singh's own posts). Variety is the only opened page that says it. Research run 2026-12-29: Cappu homepage did not list the film; theninthmaster.com did not mention Cappu.
+- Open US and Australia Prime Video storefronts. Variety's three-territory rent/buy claim is attributed to FlexSingh Studios. UK storefront opened; the other two did not. Research run 2026-12-29: US and AU Amazon pages still did not open.
+- Confirm director and producer credits on a primary besides Variety and the UK Prime Video page. BBC says wrote and starred, not directed or produced. Research run: official cast-crew page lists writer, director, producer and lead actor.
 - Pin the title: *The Ninth Master* vs *Ninth Master: Way of a Warrior*.
 - Pin runtime against one primary.
 - Filmhub on the UK Prime Video page vs FlexSingh Studios in Variety: distributor vs production company. Do not guess.
 - Singh's "first" line stays attributed to him via BBC. Do not adopt it as a headline fact.
-- Open Pukaar, Des Pardes, and the Sky News interview before using any detail that currently exists only as a search snippet.
+- Open Pukaar, Des Pardes, and the Sky News interview before using any detail that currently exists only as a search snippet. Research run opened all three.
 - Official site Warrior Pass is a separate paid watch path from Prime Video. Do not mix the two offers.
+- BBFC classification record not found on 2026-12-29. Official site prints 12A.
+- Photo rights unresolved. No press stills with stated usage terms.
 
 ## Log
 
 - 2026-12-29: NEW. Logged from the brwncltr Topic Researcher weekly competitor gap scan, Dec 22-29. Freshness checked 2026-12-29. Pages listed under Sources seen were opened this filing. Started from main `2125b77`.
 - 2026-12-29: Duplicate check. Full-text `git grep` of `content/` on main and on all remote branch heads, plus all 32 open PRs, for "Ninth Master," "Flex Singh," "Cappu Films," "FlexSingh," "Befikre," "Prabhjeet Singh," "bc-20261229." No matches on main. No `bc-20261229-*` file existed. Incidental hits only: "Mississauga" in the 2026-08-30 discovery slate (5X Fest / a concert crowd figure), not this story. GitHub PR search for "Ninth Master," "Flex Singh," and Befikre returned no pull requests. IDs `bc-20261229-01` and `bc-20261229-02` were free. 21 markdown files in `content/state/` on main.
 - 2026-12-29: Owner Aziz, DM: "Let's do 1 and 2." Status APPROVED_FOR_RESEARCH. Not editorial APPROVED. Standing owner instruction (2026-12-22): pipeline through draft creation with full approval; outreach still needs a separate go-ahead. Outreach was not authorized. No research packet, plan, outline, or draft in this change.
+- 2026-12-29: Newsroom. Aziz: "You have my approval for everything until i get a draft." Skip separate story-plan check-ins. Research packet + full draft authorized. Outreach/interviews OFF. Status moved APPROVED_FOR_RESEARCH -> RESEARCHING. Started from main `98d6113`.
+- 2026-12-29: Research packet written at `content/research/bc-20261229-01-20261229.md`. Status RESEARCHING -> DRAFTING. No interviews. No outreach. Cappu sales still Variety-only. Companies House filings opened.
+- 2026-12-29: Full draft moved to `content/ready-for-review/20261229-bc-20261229-01-ninth-master-flex-singh.md`. `draft_path: moved to review_path`. Status DRAFTING -> READY_FOR_REVIEW. Completeness gate passed. Not editorial APPROVED. Not a publish. WordPress not touched. `bc-20261229-02` not touched.
