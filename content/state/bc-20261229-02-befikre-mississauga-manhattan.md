@@ -29,7 +29,7 @@ Newsroom, 2026-12-29: Aziz wrote: "You have my approval for everything until i g
 
 Working headline, not a locked publish headline: A Mississauga Restaurant Bets Big on Manhattan.
 
-Publish-facing headline in the review packet: A Mississauga Bar Bets on a Late Night in Koreatown.
+Publish-facing headline in the review packet: A Mississauga Bar Bets on Manhattan.
 
 ## Why now
 
@@ -68,3 +68,4 @@ Unchanged from discovery (2026-12-29): audience 4, timeliness 5, cultural 3, ang
 - 2026-12-29: RESEARCHING → APPROVED_FOR_DRAFT. Enough sourced material to draft without invention, including the SLA pending-license record and 500 Foot Hearing listing. Outreach still OFF.
 - 2026-12-29: APPROVED_FOR_DRAFT → DRAFTING. Packet drafted from the research file only. No duplicate left in content/drafts/.
 - 2026-12-29: DRAFTING → READY_FOR_REVIEW. Completeness gate passed. Packet moved to content/ready-for-review/20261229-bc-20261229-02-befikre-mississauga-manhattan.md. draft_path: moved to review_path. Not APPROVED. Not published. WordPress not touched. `bc-20261229-01` not touched.
+- 2026-12-29: Content Editor review 6549220660 on PR #51 (7/10, revise). Applied required license-language fixes. Owner restated the approved angle: Mississauga-to-Manhattan expansion. Body restructured; SLA material reduced to one late paragraph. Headline now A Mississauga Bar Bets on Manhattan. Comment not requested (outreach not approved). Status remains READY_FOR_REVIEW. Not APPROVED. Not published.

@@ -1,4 +1,4 @@
-# A Mississauga Bar Bets on a Late Night in Koreatown
+# A Mississauga Bar Bets on Manhattan
 
 ## Packet metadata
 
@@ -14,11 +14,11 @@
 
 ## Proposed headline
 
-A Mississauga Bar Bets on a Late Night in Koreatown
+A Mississauga Bar Bets on Manhattan
 
 ## Story type
 
-Feature. Why a 2023 Mississauga bar and Indian kitchen is putting a large two-level room on West 33rd Street, and what the liquor file says about running that room as nightlife. Not a menu recap.
+Feature. Why a 2023 Mississauga bar and Indian kitchen is putting a large two-level room on West 33rd Street. The liquor file is one late detail of that bet.
 
 ## Target audience
 
@@ -30,7 +30,7 @@ Eater NY previewed the Manhattan opening on 28 December 2026. The restaurant's o
 
 ## Central angle
 
-Befikre already runs dinner, a bar, and late DJ nights in Mississauga. The Manhattan project is a leased two-level room at the base of a residential tower, billed as revelry, on a Koreatown block where the SLA required a 500 Foot Hearing. The pending license list still shows that application as Reconsideration.
+A Mississauga bar and kitchen that opened in 2023 is betting on a large Manhattan room. The founders, the Enfield Place night, the West 33rd lease, the chef, and the New Year's Eve opening carry the piece. The liquor file is one late detail of the bet.
 
 ## Primary sources
 
@@ -57,7 +57,8 @@ Befikre already runs dinner, a bar, and late DJ nights in Mississauga. The Manha
 ## Reporting / research notes
 
 - Drafted only from `content/research/bc-20261229-02-20261229.md`. No interviews. No outreach.
-- 220 seats, 5,600 square feet, and 14 January 2027 stay attributed. Official NYC pages fetched this run do not state those figures or that date.
+- 220 seats stay attributed to Eater. 5,600 square feet stay attributed to Traded. 14 January 2027 stays attributed to Eater.
+- Comment not requested (outreach not approved).
 - Second NYE seating on the restaurant site is 7:15 / 7:30 p.m. Eater and New India Abroad listed 8:15 / 8:30. Copy uses the restaurant's times.
 - Instagram not opened. Rampal quote printed by New India Abroad is unused.
 - "First US outlet" omitted.
@@ -66,61 +67,59 @@ Befikre already runs dinner, a bar, and late DJ nights in Mississauga. The Manha
 
 ## Outline
 
-1. Mississauga NYE: doors 10:30, DJ until 2:30.
-2. Take: the suburban room already sells a late night; Manhattan is the larger room, and the liquor file is unfinished.
-3. Enfield Place, 2023, bar by night.
-4. West 33rd lease, two-level room, NYE DJ set.
-5. SLA 500 Foot Hearing and Reconsideration status.
-6. Close on the two DJ clocks.
+1. Mississauga NYE scene, then the Manhattan bet.
+2. Founders and the Enfield Place room.
+3. West 33rd lease, 5,600 square feet, 220 seats.
+4. Chef, menu, NYE, January 14.
+5. One late SLA paragraph.
+6. Close on the Manhattan homepage night.
 
 ## Full draft
 
-On New Year's Eve in Mississauga, Befikre's events page keeps the night simple. "Doors open at 10:30 PM and the DJ plays until 2:30 AM." The same calendar date, the Manhattan site is selling a different version of the brand at 42 West 33rd Street: five-course seatings, then "a live DJ set" with Arjun Rampal, and a note that "Dining reservations do not include access to the Arjun Rampal event."
+On New Year's Eve in Mississauga, Befikre's events page keeps the night simple. "Doors open at 10:30 PM and the DJ plays until 2:30 AM." The same calendar date, the Manhattan site is selling a second room at 42 West 33rd Street: five-course seatings, then "a live DJ set" with Arjun Rampal, and a note that "Dining reservations do not include access to the Arjun Rampal event."
 
-The Mississauga room already knows how to run past dinner. The Manhattan project is a larger version of that night, set on a Koreatown block where the State Liquor Authority required a 500 Foot Hearing, and where the pending-licenses list still shows the restaurant liquor application as Reconsideration.
+A bar and kitchen that opened in Mississauga in 2023 is betting on a Manhattan room Eater said was "fitting 220 diners." The founders already run dinner, a bar, and a late DJ night on Enfield Place. West 33rd Street is the larger version of that bet.
 
-## A bar by night in Mississauga
+## The room on Enfield Place
 
-Befikre Bar + Indian Kitchen sits at 295 Enfield Place, and the restaurant's own About page describes the split the room is built for: "A restaurant by day and a plush bar by night, our bar + kitchen concept brings two sides of Befikre together." The homepage adds that "Live performances, DJ sets, and Sufi nights bring music into the evening." INsauga, writing on 20 June 2023 as the room was opening near Square One, put the space at more than 10,000 square feet with a rooftop patio, and said the owners of Toronto's Tamasha were behind it. Eater later named the co-founders as Kiranpreet "Amber" Nagra, Supreeth "Steve" Totani and Karan Bajaj, and said they opened the original restaurant in Mississauga in 2023. The Canadian trademark BEFIKRE is registered to 1000394177 Ontario Inc. at that Enfield Place address, and the applicant's translation on the CIPO record is carefree.
+Befikre Bar + Indian Kitchen sits at 295 Enfield Place, and the restaurant's own About page describes the split the room is built for: "A restaurant by day and a plush bar by night, our bar + kitchen concept brings two sides of Befikre together." The homepage adds that "Live performances, DJ sets, and Sufi nights bring music into the evening." INsauga, writing on 20 June 2023 as the room was opening near Square One, put the space at more than 10,000 square feet with a rooftop patio, and said the owners of Toronto's Tamasha were behind it. Eater later named the co-founders as Kiranpreet "Amber" Nagra, Supreeth "Steve" Totani and Karan Bajaj, and said they opened the original restaurant in Mississauga in 2023.
 
-That suburban night is already a ticketed party. Mississauga's New Year's Eve packages run $189 and $249 a person, with last call for alcohol at 2:00 a.m. and the DJ set ending at 2:30. The New York room is an attempt to carry that late night across the border.
+That suburban night is already a ticketed party. Mississauga's New Year's Eve packages run $189 and $249 a person, with last call for alcohol at 2:00 a.m. and the DJ set ending at 2:30.
 
-## West 33rd, two levels
+## A lease on West 33rd
 
-Traded recorded a Befikre lease at 42 West 33rd Street in November 2025, 5,600 square feet, with Torkian Group as landlord. New York Department of State records show BEFIKRE NYC LLC filed on 8 August 2025. Department of Buildings filings from 2026 describe renovation of an existing ground-floor restaurant and mezzanine. Eater said the room was "fitting 220 diners." Hall PR, the restaurant's publicist, added that the space includes an outdoor dining area.
+Traded recorded a Befikre lease at 42 West 33rd Street in November 2025, 5,600 square feet, with Torkian Group as landlord. New York Department of State records show BEFIKRE NYC LLC filed on 8 August 2025. Department of Buildings filings from 2026 describe renovation of an existing ground-floor restaurant and mezzanine. Eater placed the room in Koreatown, between Fifth Avenue and Broadway. Hall PR, the restaurant's publicist, added that the space includes an outdoor dining area.
 
-The restaurant's homepage sells the night as a change of character: "The lights soften, the music rises and the room comes alive with performance." It promises "Live musicians, aerial artistry and immersive projections set the scene for an evening of uninhibited celebration, true to the spirit of Befikre." Eater's Nadia Chaudhury dated the official opening to Thursday, January 14, 2027. Restaurant openings slip. Before that date, the site is already selling New Year's Eve: first seating 5:15 / 5:30 p.m. at $185, second seating 7:15 / 7:30 p.m. at $225, then the Rampal DJ set as a separate ticket.
+The restaurant's homepage promises "Live musicians, aerial artistry and immersive projections set the scene for an evening of uninhibited celebration, true to the spirit of Befikre."
 
-Chef Prabhjeet Singh, whom Eater identified as most recently the opening chef de cuisine of Ambassadors Clubhouse in New York, is leading a menu Eater said would differ from the Canadian location. After dinner, the room still has to get a liquor license on a block the Authority already treated as crowded.
+## The kitchen, then New Year's Eve
 
-## The 500-foot block
+Chef Prabhjeet Singh, whom Eater identified as most recently the opening chef de cuisine of Ambassadors Clubhouse in New York, is leading a menu Eater said would differ from the Canadian location. Eater wrote that the New York menu is centered more on the royal cuisines of the Indian subcontinent. Singh told Eater, "I had learned different palace cuisines," while cooking at the Leela Bhartiya City in Bengaluru and Taj Falaknuma Palace in Hyderabad.
 
-On 23 March 2026 the Liquor Authority received application NA-0340-26-106622 from BEFIKRE NYC LLC, doing business as Befikre, for a class 340 restaurant liquor license at 42 W 33rd St. On 16 April 2026 the Authority listed that application on its 500 Foot Hearing calendar. The hearing page says those sessions are held when an on-premises liquor application lands in a city of 20,000 or more people and "there are already three or more 'on-premises' liquor licenses within 500 feet of the premises to which an application is being sought." The Authority's 500 Foot Law page adds that in that situation "the license cannot be issued unless the Authority makes an affirmative finding that it is in the public interest to issue the license."
+Eater's Nadia Chaudhury dated the official opening to Thursday, January 14, 2027. Before that date, the site is already selling New Year's Eve: first seating 5:15 / 5:30 p.m. at $185, second seating 7:15 / 7:30 p.m. at $225, then the Rampal DJ set as a separate ticket.
 
-The pending-licenses list, updated 28 December 2026, still shows the Befikre application. The status field reads Reconsideration. Advisory 2023-3, the Authority's own note on the process, says that after a disapproval the applicant may, instead of a disapproval hearing, "request reconsideration of the application disapproval." No Befikre license or temporary operating permit appears on the Authority's active-licenses list.
+On 23 March 2026 the Liquor Authority received a class 340 restaurant liquor application from BEFIKRE NYC LLC for 42 W 33rd St, and on 16 April 2026 it listed that application for a 500 Foot Hearing. The pending-licenses list, updated 28 December 2026, still shows the status as Reconsideration. Under Advisory 2023-3, reconsideration is the step an applicant takes after a disapproval. The written decision wasn't available. Eater listed weekend hours until 2 a.m., and the site is selling a live DJ set. Whether that night can run there is up to the Authority.
 
-After a 500 Foot Hearing, the Authority's temporary-permit page says New York City permits carry a closing time no later than midnight, and "recorded background music only indoors- no live music, DJs, karaoke or dancing." Eater listed weekend hours until 2 a.m. The restaurant is advertising a live DJ set. A full license can carry its own stipulations. A temporary permit on this block is written for a quieter room than the one the website is selling.
-
-On West 33rd Street, the New Year's Eve page still splits the night: dinner reservations, then Rampal's set as a separate ticket, while Mississauga's DJ is booked until 2:30 a.m.
+On the Manhattan homepage, the night is sold as a change of character: "The lights soften, the music rises and the room comes alive with performance."
 
 ## Facts requiring final verification
 
 - Re-check the 14 January 2027 opening date close to publication. Official NYC pages did not state it.
-- 220 seats and 5,600 square feet: attributed; DOB datasets retrieved did not confirm a 220-person occupancy.
+- 220 seats attributed to Eater. 5,600 square feet attributed to Traded. DOB datasets retrieved did not confirm a 220-person occupancy.
 - Written SLA disapproval and reconsideration papers not retrieved. Status is the pending-list field only.
 - CB5 disposition for 42 W 33rd not found.
 - Second NYE seating time: restaurant site vs Eater / New India Abroad.
 - Hours listed by Eater not confirmed on the restaurant pages fetched.
 - Photo rights UNRESOLVED.
-- Ontario numbered-company incorporation date not confirmed on an opened official registry profile. CIPO ties the company to the Mississauga address.
+- Comment not requested (outreach not approved).
 
 ## SEO title
 
-Befikre from Mississauga to Koreatown: the West 33rd Street nightlife bet
+Befikre's Mississauga bar bets on a Manhattan room on West 33rd Street
 
 ## Meta description
 
-Befikre runs late DJ nights in Mississauga. Its West 33rd Street room is booked for New Year's Eve while the liquor application sits in reconsideration.
+Befikre opened in Mississauga in 2023. Founders are taking a West 33rd Street room, with New Year's Eve on the calendar before Eater's January opening date.
 
 ## Slug
 
@@ -128,7 +127,7 @@ befikre-mississauga-koreatown-west-33rd
 
 ## Excerpt
 
-Befikre's Mississauga room already keeps a DJ on until 2:30 a.m. The Manhattan project is a two-level room on West 33rd Street, with a New Year's Eve set billed before opening, and a liquor application the State Liquor Authority still lists as Reconsideration.
+Befikre opened in Mississauga in 2023 as a bar and kitchen that already stays late. The founders are taking a two-level room on West 33rd Street, with New Year's Eve billed before Eater's January 14 opening.
 
 ## Category
 
@@ -144,9 +143,9 @@ Befikre, Mississauga, Koreatown, West 33rd Street, Arjun Rampal, Prabhjeet Singh
 
 ## Social captions
 
-- Instagram/feed: Mississauga already keeps Befikre's DJ on until 2:30 a.m. The Manhattan room on West 33rd Street is selling a New Year's Eve set with Arjun Rampal. The liquor application is still listed as Reconsideration.
-- X/Twitter-length: Befikre built a late night in Mississauga. The Koreatown room is bigger. The SLA list still shows the liquor application as Reconsideration.
-- Newsletter blurb: A 2023 Mississauga bar is taking a two-level room at the base of a West 33rd Street tower. The DJ set is on the calendar. The liquor file is not finished.
+- Instagram/feed: Befikre opened in Mississauga in 2023. The founders are taking a West 33rd Street room in Manhattan, with a New Year's Eve DJ set billed before the January opening Eater dated.
+- X/Twitter-length: A 2023 Mississauga bar is betting on a Manhattan room. West 33rd Street, New Year's Eve, then Eater's January 14 date.
+- Newsletter blurb: The Enfield Place room already sells dinner, a bar, and a late DJ night. Befikre's founders are taking that bet to a leased room on West 33rd Street.
 
 Still no invented facts. These captions are not live posts.
 
