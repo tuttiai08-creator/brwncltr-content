@@ -7,7 +7,7 @@
 | Task ID | bc-20261229-01-ninth-master-flex-singh |
 | State | READY_FOR_REVIEW |
 | Research date | 2026-12-29 |
-| Last updated | 2026-12-29 (closing lead-in revision) |
+| Last updated | 2026-12-29 (re-review 6549177477) |
 | Authoring agent / human | brwncltr research/draft run (Cursor cloud agent) |
 | Primary beat | Music / film / television |
 | Secondary beat (optional) | Diaspora life and identity |
@@ -80,7 +80,7 @@ Full URLs, retrieval dates, conflicts, and the photo-rights note: `content/resea
 
 ## Full draft
 
-Sky News sat Flex Singh down with Richard Chan and Marty Mummery and rolled a clip from *The Ninth Master: Way of a Warrior*. On screen, a voice off-screen asks the hero what motivates him. "My turban," he says. "It represents hope." The presenter called it a world premiere day in Slough, and Singh, who wrote the film, directed it, and plays the lead, told her it had taken over four years.
+Sky News sat Flex Singh down with Richard Chan and Marty Mummery and rolled a clip from *The Ninth Master: Way of a Warrior*. In the clip, an off-screen voice asks the hero what motivates him. "My turban," he says. "It represents hope." The presenter called it a world premiere day in Slough, and Singh, who wrote the film, directed it, and plays the lead, told the presenter it had taken over four years.
 
 He plays a young man working a London kitchen, an orphan who learns discipline from a samurai mentor and finds, as Singh put it in that studio, "small acts of kindness in his everyday life." The official trailer calls him a humble kitchen porter. That is the film Singh kept in his own hands: a British martial-arts picture with a Sikh lead, made through FlexSingh Studios, now being offered to overseas buyers after a run of UK premieres.
 
@@ -94,13 +94,13 @@ BBC, in March, quoted Singh calling the feature "the world's first Sikh superher
 
 ## A kitchen, a mentor, a named set of values
 
-On the official cast page, Singh is writer, director, producer, and lead, and the studio says he performed his own stunts. Chan plays Kumaru, the samurai who guides him. Mummery plays Titus, an exiled Viking warlord. Amber Doig-Thorne plays Laura. Variety's plot is the same spine: Kumaru tells Flex he is next in line to the Nine Masters, and Titus wants the order's power.
+On the official cast page, Singh is writer, director, producer, and lead who performed his own stunts, with Chan as Kumaru, Mummery as Titus, and Amber Doig-Thorne as Laura. Variety's plot is the same spine: Kumaru tells Flex he is next in line to the Nine Masters, and Titus wants the order's power.
 
 Singh told Variety he grew up watching martial arts films and admiring warrior traditions from around the world, and that he wanted "to bring them together in one film with a Sikh hero at its heart." The studio's own gloss for the mood of the film is Chardikala, "rising through darkness with light." Variety spells it Chardi Kala and glosses it as the determination to keep one's spirits high through hardship, paired with seva, or selfless service. BBC Religions puts seva more plainly: a Sikh serves God by serving other people every day. Jasvir Singh, on BBC Radio 4 in 2020, called Chardi Kala the habit of staying in a helpful and positive frame of mind even in adversity.
 
 The trailer description sets the story in modern-day London, and Variety says the dialogue is in English, with some Punjabi. Singh told the BBC he grew up in Wolverhampton and in the Midlands, walking and playing football on the streets, and that he wanted young people, "not just Sikhs but all British children," to see that you can stand tall in who you are. Census 2021 counted 31,769 Sikhs in Wolverhampton, 12 percent of the city, in the English region with the most Sikhs of all.
 
-When Sky News asked how he got from an idea to a premiere, including the money, Singh said: "I think the key word here, in my language, is called sabr, which means to have patience." He had made short films in the superhero genre before this, he said, and he had worked in TV production. On Brit Punjabi he said the feature was funded and backed by his own studio, so the story would stay in his control. Companies House lists FLEXSINGH LTD, incorporated on 4 July 2022, and FLEXSINGH STUDIOS LTD, incorporated on 9 October 2025, both with Hamraj Singh as director. The official site copyrights the film to FlexSingh Studios.
+When Sky News asked how he got from an idea to a premiere, including the money, Singh said: "I think the key word here, in my language, is called sabr, which means to have patience." He had made short films in the superhero genre before this, he said, and he had worked in TV production. On Brit Punjabi he said the feature was funded and backed by his own studio, so the story would stay in his control. Companies House lists FLEXSINGH LTD, incorporated on 4 July 2022, and FLEXSINGH STUDIOS LTD, incorporated on 9 October 2025. Hamraj 'Flex' Singh is director of both, and he holds 75% or more of FLEXSINGH STUDIOS LTD. The official site copyrights the film to FlexSingh Studios.
 
 ## UK rooms, then a sales desk
 
