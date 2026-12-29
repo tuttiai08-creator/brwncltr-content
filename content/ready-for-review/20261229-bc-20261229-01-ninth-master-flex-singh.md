@@ -7,7 +7,7 @@
 | Task ID | bc-20261229-01-ninth-master-flex-singh |
 | State | READY_FOR_REVIEW |
 | Research date | 2026-12-29 |
-| Last updated | 2026-12-29 |
+| Last updated | 2026-12-29 (Content Editor revision) |
 | Authoring agent / human | brwncltr research/draft run (Cursor cloud agent) |
 | Primary beat | Music / film / television |
 | Secondary beat (optional) | Diaspora life and identity |
@@ -76,11 +76,11 @@ Full URLs, retrieval dates, conflicts, and the photo-rights note: `content/resea
 4. Kitchen job, Kumaru, Titus, seva and Chardi Kala.
 5. Four years, own stunts, Companies House dates, sabr.
 6. UK rooms, Prime Video rent, Warrior Pass, Variety's Cappu report.
-7. Close on the trailer line about the turban.
+7. Close on Singh's BBC turban line, with no commentary after it.
 
 ## Full draft
 
-Sky News sat Flex Singh down with Richard Chan and Marty Mummery and rolled a clip from the film they had come to talk about. On screen, someone asks the hero what motivates him. "My turban," he says. "It represents hope." The presenter called it a world premiere day in Slough, and Singh, who wrote the film, directed it, and plays the lead, told her it had taken over four years.
+Sky News sat Flex Singh down with Richard Chan and Marty Mummery and rolled a clip from *The Ninth Master: Way of a Warrior*. On screen, a voice off-screen asks the hero what motivates him. "My turban," he says. "It represents hope." The presenter called it a world premiere day in Slough, and Singh, who wrote the film, directed it, and plays the lead, told her it had taken over four years.
 
 He plays a young man working a London kitchen, an orphan who learns discipline from a samurai mentor and finds, as Singh put it in that studio, "small acts of kindness in his everyday life." The official trailer calls him a humble kitchen porter. That is the film Singh kept in his own hands: a British martial-arts picture with a Sikh lead, made through FlexSingh Studios, now being offered to overseas buyers after a run of UK premieres.
 
@@ -88,9 +88,9 @@ He plays a young man working a London kitchen, an orphan who learns discipline f
 
 The title is older than the feature. On 30 April 2021 a short film called *The Ninth Master* went up on Singh's YouTube channel, dedicated to Sri Guru Tegh Bahadur Ji's 400th Gurpurab. Sikh24, writing the next day, described a superhero on a journey to discover the legacy of the ninth Sikh Guru, and quoted Singh asking viewers to "learn about Guru Tegh Bahadur Ji's history and read Gurbani." BBC Religions calls Guru Tegh Bahadur the ninth of the ten Gurus, born in Amritsar, remembered for championing religious freedom and beheaded in Delhi in 1675.
 
-The 2026 feature keeps the title. The official synopsis sets up Spartans, Vikings, and Samurai, then an order of Eight Masters, and a Sikh warrior chosen as the Ninth. Singh told Brit Punjabi the same plot in his own words: a lineage of traditional warriors, and a Sikh chosen as the Ninth Master. The shared title is the sourced link back to that 2021 dedication. The longer film, as the synopsis tells it, is a prophecy story set in modern London.
+The 2026 feature keeps the title. The official synopsis sets up Spartans, Vikings, and Samurai, then an order of Eight Masters, and a Sikh warrior chosen as the Ninth. Singh told Brit Punjabi the same plot in his own words: a lineage of traditional warriors, and a Sikh chosen as the Ninth Master. The longer film, as the synopsis tells it, is a prophecy story set in modern London.
 
-BBC, in March, quoted Singh calling the feature "the world's first Sikh superhero film in the English language." He had already used a close version of that line on Sky News in February.
+BBC, in March, quoted Singh calling the feature "the world's first Sikh superhero film in the English language."
 
 ## A kitchen, a mentor, a named set of values
 
@@ -98,7 +98,7 @@ On the official cast page, Singh is writer, director, producer, and lead, and th
 
 Singh told Variety he grew up watching martial arts films and admiring warrior traditions from around the world, and that he wanted "to bring them together in one film with a Sikh hero at its heart." The studio's own gloss for the mood of the film is Chardikala, "rising through darkness with light." Variety spells it Chardi Kala and glosses it as the determination to keep one's spirits high through hardship, paired with seva, or selfless service. BBC Religions puts seva more plainly: a Sikh serves God by serving other people every day. Jasvir Singh, on BBC Radio 4 in 2020, called Chardi Kala the habit of staying in a helpful and positive frame of mind even in adversity.
 
-The trailer description sets the story in modern-day London, and Variety says the dialogue is in English, with some Punjabi. Singh told the BBC he grew up in Wolverhampton and in the Midlands, walking and playing football on the streets, and that he wanted young people, "not just Sikhs but all British children," to see that you can stand tall in who you are. Census 2021 counted 172,398 people in the West Midlands who identified as Sikh, the largest of the English regional counts, and 31,769 in Wolverhampton, 12.0 percent of that city.
+The trailer description sets the story in modern-day London, and Variety says the dialogue is in English, with some Punjabi. Singh told the BBC he grew up in Wolverhampton and in the Midlands, walking and playing football on the streets, and that he wanted young people, "not just Sikhs but all British children," to see that you can stand tall in who you are. Census 2021 counted 31,769 Sikhs in Wolverhampton, 12 percent of the city, in the English region with the most Sikhs of all.
 
 When Sky News asked how he got from an idea to a premiere, including the money, Singh said: "I think the key word here, in my language, is called sabr, which means to have patience." He had made short films in the superhero genre before this, he said, and he had worked in TV production. On Brit Punjabi he said the feature was funded and backed by his own studio, so the story would stay in his control. Companies House lists FLEXSINGH LTD, incorporated on 4 July 2022, and FLEXSINGH STUDIOS LTD, incorporated on 9 October 2025, both with Hamraj Singh as director. The official site copyrights the film to FlexSingh Studios.
 
@@ -106,11 +106,11 @@ When Sky News asked how he got from an idea to a premiere, including the money, 
 
 The studio's January 2026 press release set a world premiere in Slough on 21 February. Singh told Sky News they had 200 guests lined up for a sold-out night, with Birmingham and East London also on the list. BBC covered the West Midlands premiere at Midlands Arts Centre in Birmingham. Later dates on the official events page and in local papers run through Gravesend in June, supported by Guru Nanak Darbar Gurdwara, and Cineworld Wolverhampton on 1 July. Variety, in December, named screenings in East London, Slough, and Cineworld Wolverhampton.
 
-The UK Prime Video page offers the film to rent in HD for £4.49, lists Flex Singh as director and producer, and prints Filmhub as the studio. Separately, theninthmaster.com sells a Warrior Pass at £4.99 for a one-time worldwide watch. The official site prints a runtime of 1h 57m and a 12A rating. Variety says the film can be rented or bought on Prime Video in the UK, the US, and Australia, citing FlexSingh Studios.
+In the UK it rents on Prime Video for £4.49, and the official site sells a one-time worldwide stream. Variety says the film can be rented or bought on Prime Video in the UK, the US, and Australia, citing FlexSingh Studios.
 
-On 28 December Variety reported that *The Ninth Master* had landed at Hong Kong-based Cappu Films for international sales, and that Cappu was fielding buyer inquiries for rights that remain open. Janice Woo, Cappu's founder, told Variety: "What stayed with me was that the hero starts out washing dishes in London." Cappu's homepage, the next day, still listed other titles, and the film's own site did not mention Cappu. Singh's Variety line was about the wait: "Fans keep asking when they'll be able to see 'The Ninth Master' in their country. We're ready to bring it to them."
+On 28 December Variety reported that *The Ninth Master* had landed at Hong Kong-based Cappu Films for international sales, and that Cappu was fielding buyer inquiries for rights that remain open. Janice Woo, Cappu's founder, told Variety: "What stayed with me was that the hero starts out washing dishes in London." Singh's Variety line was about the wait: "Fans keep asking when they'll be able to see 'The Ninth Master' in their country. We're ready to bring it to them."
 
-In the trailer, someone has already had enough of him. "Your job is to scrub my floor and clean my plates," the voice says. "You're fired."
+He has a line for what the hero runs on, and it isn't the samurai or the prophecy. "For me, the turban is my crown," he told the BBC. "It is my identity, my strength and my responsibility."
 
 ## Facts requiring final verification
 
