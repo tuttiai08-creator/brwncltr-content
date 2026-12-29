@@ -7,7 +7,7 @@
 | Task ID | bc-20261229-01-ninth-master-flex-singh |
 | State | READY_FOR_REVIEW |
 | Research date | 2026-12-29 |
-| Last updated | 2026-12-29 (Content Editor revision) |
+| Last updated | 2026-12-29 (closing lead-in revision) |
 | Authoring agent / human | brwncltr research/draft run (Cursor cloud agent) |
 | Primary beat | Music / film / television |
 | Secondary beat (optional) | Diaspora life and identity |
@@ -110,7 +110,7 @@ In the UK it rents on Prime Video for £4.49, and the official site sells a one-
 
 On 28 December Variety reported that *The Ninth Master* had landed at Hong Kong-based Cappu Films for international sales, and that Cappu was fielding buyer inquiries for rights that remain open. Janice Woo, Cappu's founder, told Variety: "What stayed with me was that the hero starts out washing dishes in London." Singh's Variety line was about the wait: "Fans keep asking when they'll be able to see 'The Ninth Master' in their country. We're ready to bring it to them."
 
-He has a line for what the hero runs on, and it isn't the samurai or the prophecy. "For me, the turban is my crown," he told the BBC. "It is my identity, my strength and my responsibility."
+He told the BBC what the hero is built on: "For me, the turban is my crown. It is my identity, my strength and my responsibility."
 
 ## Facts requiring final verification
 
