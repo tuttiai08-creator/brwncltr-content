@@ -78,19 +78,15 @@ A Mississauga bar and kitchen that opened in 2023 is betting on a large Manhatta
 
 On New Year's Eve in Mississauga, Befikre's events page keeps the night simple. "Doors open at 10:30 PM and the DJ plays until 2:30 AM." The same calendar date, the Manhattan site is selling a second room at 42 West 33rd Street: five-course seatings, then "a live DJ set" with Arjun Rampal, and a note that "Dining reservations do not include access to the Arjun Rampal event."
 
-A bar and kitchen that opened in Mississauga in 2023 is betting on a Manhattan room Eater said was "fitting 220 diners." The founders already run dinner, a bar, and a late DJ night on Enfield Place. West 33rd Street is the larger version of that bet.
+A bar and kitchen that opened in Mississauga in 2023 is betting on a Manhattan room Eater said was "fitting 220 diners." The founders already run dinner, a bar, and a late DJ night on Enfield Place. INsauga put Mississauga at more than 10,000 square feet of space and a large rooftop patio. Traded recorded 5,600 square feet for the Manhattan lease.
 
 ## The room on Enfield Place
 
-Befikre Bar + Indian Kitchen sits at 295 Enfield Place, and the restaurant's own About page describes the split the room is built for: "A restaurant by day and a plush bar by night, our bar + kitchen concept brings two sides of Befikre together." The homepage adds that "Live performances, DJ sets, and Sufi nights bring music into the evening." INsauga, writing on 20 June 2023 as the room was opening near Square One, put the space at more than 10,000 square feet with a rooftop patio, and said the owners of Toronto's Tamasha were behind it. Eater later named the co-founders as Kiranpreet "Amber" Nagra, Supreeth "Steve" Totani and Karan Bajaj, and said they opened the original restaurant in Mississauga in 2023.
-
-That suburban night is already a ticketed party. Mississauga's New Year's Eve packages run $189 and $249 a person, with last call for alcohol at 2:00 a.m. and the DJ set ending at 2:30.
+Befikre Bar + Indian Kitchen sits at 295 Enfield Place, and the restaurant's own About page describes the split the room is built for: "A restaurant by day and a plush bar by night, our bar + kitchen concept brings two sides of Befikre together." The homepage adds that "Live performances, DJ sets, and Sufi nights bring music into the evening." INsauga, writing on 20 June 2023 as the room was opening near Square One, said the owners of Toronto's Tamasha were behind it. Eater later named the co-founders as Kiranpreet "Amber" Nagra, Supreeth "Steve" Totani and Karan Bajaj, and said they opened the original restaurant in Mississauga in 2023. Mississauga's New Year's Eve packages on befikre.ca run CAD $189 and CAD $249 a person, plus tax and 15% gratuity, with last call for alcohol at 2:00 a.m. and the DJ set ending at 2:30.
 
 ## A lease on West 33rd
 
-Traded recorded a Befikre lease at 42 West 33rd Street in November 2025, 5,600 square feet, with Torkian Group as landlord. New York Department of State records show BEFIKRE NYC LLC filed on 8 August 2025. Department of Buildings filings from 2026 describe renovation of an existing ground-floor restaurant and mezzanine. Eater placed the room in Koreatown, between Fifth Avenue and Broadway. Hall PR, the restaurant's publicist, added that the space includes an outdoor dining area.
-
-The restaurant's homepage promises "Live musicians, aerial artistry and immersive projections set the scene for an evening of uninhibited celebration, true to the spirit of Befikre."
+Traded recorded a Befikre lease at 42 West 33rd Street in November 2025, with Torkian Group as landlord. New York Department of State records show BEFIKRE NYC LLC filed on 8 August 2025. Department of Buildings filings from 2026 describe renovation of an existing ground-floor restaurant and mezzanine. Eater placed the room in Koreatown, between Fifth Avenue and Broadway. Hall PR, the restaurant's publicist, added that the space includes an outdoor dining area. The restaurant's homepage promises "Live musicians, aerial artistry and immersive projections set the scene for an evening of uninhibited celebration, true to the spirit of Befikre."
 
 ## The kitchen, then New Year's Eve
 
@@ -99,8 +95,6 @@ Chef Prabhjeet Singh, whom Eater identified as most recently the opening chef de
 Eater's Nadia Chaudhury dated the official opening to Thursday, January 14, 2027. Before that date, the site is already selling New Year's Eve: first seating 5:15 / 5:30 p.m. at $185, second seating 7:15 / 7:30 p.m. at $225, then the Rampal DJ set as a separate ticket.
 
 On 23 March 2026 the Liquor Authority received a class 340 restaurant liquor application from BEFIKRE NYC LLC for 42 W 33rd St, and on 16 April 2026 it listed that application for a 500 Foot Hearing. The pending-licenses list, updated 28 December 2026, still shows the status as Reconsideration. Under Advisory 2023-3, reconsideration is the step an applicant takes after a disapproval. The written decision wasn't available. Eater listed weekend hours until 2 a.m., and the site is selling a live DJ set. Whether that night can run there is up to the Authority.
-
-On the Manhattan homepage, the night is sold as a change of character: "The lights soften, the music rises and the room comes alive with performance."
 
 ## Facts requiring final verification
 
