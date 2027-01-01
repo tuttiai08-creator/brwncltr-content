@@ -10,6 +10,36 @@ from .errors import HandoffError
 
 HEADING_RE = re.compile(r"^## (.+?)\s*$", re.MULTILINE)
 
+# Packet section titles from ARTICLE_TEMPLATE.md. A ## inside the article
+# body is a subhead, not a new packet section. Treating every ## as a
+# section boundary drops the draft at the first subhead.
+PACKET_HEADINGS = frozenset(
+    {
+        "Packet metadata",
+        "Proposed headline",
+        "Story type",
+        "Target audience",
+        "Why now",
+        "Central angle",
+        "Primary sources",
+        "Secondary sources",
+        "Reporting / research notes",
+        "Outline",
+        "Full draft",
+        "Facts requiring final verification",
+        "SEO title",
+        "Meta description",
+        "Slug",
+        "Excerpt",
+        "Category",
+        "Tags",
+        "Internal-link opportunities",
+        "Social captions",
+        "Featured-image concept",
+        "Research date",
+    }
+)
+
 
 @dataclass
 class ArticlePacket:
@@ -67,7 +97,11 @@ def parse_packet(path: Path) -> ArticlePacket:
 
 
 def _sections(text: str) -> dict[str, str]:
-    matches = list(HEADING_RE.finditer(text))
+    matches = [
+        match
+        for match in HEADING_RE.finditer(text)
+        if match.group(1).strip() in PACKET_HEADINGS
+    ]
     out: dict[str, str] = {}
     for index, match in enumerate(matches):
         start = match.end()
